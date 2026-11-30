@@ -71,7 +71,7 @@ class LocalPlansContact(BaseModel):
     """
     PINS LPA Code
     """
-    startDate: AwareDatetime
+    startDate: AwareDatetime | None
     """
     Start date
     """

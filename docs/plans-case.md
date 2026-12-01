@@ -1127,7 +1127,7 @@ Reference this group by using
 | [emailAddress](#emailaddress) | `string` | Required | cannot be null | [Local Plans Case](plans-case-defs-localplanscontact-properties-emailaddress.md "plans-case.schema.json#/$defs/localPlansContact/properties/emailAddress") |
 | [phone](#phone)               | `string` | Optional | can be null    | [Local Plans Case](plans-case-defs-localplanscontact-properties-phone.md "plans-case.schema.json#/$defs/localPlansContact/properties/phone")               |
 | [pinsLpaCode](#pinslpacode)   | `string` | Required | cannot be null | [Local Plans Case](plans-case-defs-localplanscontact-properties-pinslpacode.md "plans-case.schema.json#/$defs/localPlansContact/properties/pinsLpaCode")   |
-| [startDate](#startdate)       | `string` | Required | cannot be null | [Local Plans Case](plans-case-defs-localplanscontact-properties-startdate.md "plans-case.schema.json#/$defs/localPlansContact/properties/startDate")       |
+| [startDate](#startdate)       | `string` | Required | can be null    | [Local Plans Case](plans-case-defs-localplanscontact-properties-startdate.md "plans-case.schema.json#/$defs/localPlansContact/properties/startDate")       |
 | [endDate](#enddate)           | `string` | Optional | can be null    | [Local Plans Case](plans-case-defs-localplanscontact-properties-enddate.md "plans-case.schema.json#/$defs/localPlansContact/properties/endDate")           |
 
 ### id
@@ -1256,7 +1256,7 @@ Start date
 
 * Type: `string`
 
-* cannot be null
+* can be null
 
 * defined in: [Local Plans Case](plans-case-defs-localplanscontact-properties-startdate.md "plans-case.schema.json#/$defs/localPlansContact/properties/startDate")
 

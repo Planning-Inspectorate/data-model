@@ -4701,7 +4701,7 @@ export interface LocalPlansContact {
   /**
    * Start date
    */
-  startDate: string;
+  startDate: string | null;
   /**
    * End date
    */

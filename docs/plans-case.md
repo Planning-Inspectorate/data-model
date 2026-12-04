@@ -34,6 +34,7 @@
 | [gateway3ExpectedDate](#gateway3expecteddate)                                 | `string`  | Optional | can be null    | [Local Plans Case](plans-case-properties-gateway3expecteddate.md "plans-case.schema.json#/properties/gateway3ExpectedDate")                                 |
 | [gateway3ActualDate](#gateway3actualdate)                                     | `string`  | Optional | can be null    | [Local Plans Case](plans-case-properties-gateway3actualdate.md "plans-case.schema.json#/properties/gateway3ActualDate")                                     |
 | [gateway3AssessorId](#gateway3assessorid)                                     | `array`   | Optional | can be null    | [Local Plans Case](plans-case-properties-gateway3assessorid.md "plans-case.schema.json#/properties/gateway3AssessorId")                                     |
+| [gateway3Submissions](#gateway3submissions)                                   | `array`   | Optional | can be null    | [Local Plans Case](plans-case-properties-gateway3submissions.md "plans-case.schema.json#/properties/gateway3Submissions")                                   |
 | [completionDate](#completiondate)                                             | `string`  | Optional | can be null    | [Local Plans Case](plans-case-properties-completiondate.md "plans-case.schema.json#/properties/completionDate")                                             |
 | [actualSubmissionForExaminationDate](#actualsubmissionforexaminationdate)     | `string`  | Optional | can be null    | [Local Plans Case](plans-case-properties-actualsubmissionforexaminationdate.md "plans-case.schema.json#/properties/actualSubmissionForExaminationDate")     |
 | [examiningInspectorId](#examininginspectorid)                                 | `array`   | Optional | can be null    | [Local Plans Case](plans-case-properties-examininginspectorid.md "plans-case.schema.json#/properties/examiningInspectorId")                                 |
@@ -648,6 +649,24 @@ Gateway 3 Assessor inspector(s)
 ### gateway3AssessorId Type
 
 `object[]` ([Details](plans-case-defs-inspector.md))
+
+## gateway3Submissions
+
+History of gateway3 submissions(s)
+
+`gateway3Submissions`
+
+* is optional
+
+* Type: `object[]` ([Details](plans-case-defs-gateway3submissionhistory.md))
+
+* can be null
+
+* defined in: [Local Plans Case](plans-case-properties-gateway3submissions.md "plans-case.schema.json#/properties/gateway3Submissions")
+
+### gateway3Submissions Type
+
+`object[]` ([Details](plans-case-defs-gateway3submissionhistory.md))
 
 ## completionDate
 
@@ -1439,5 +1458,110 @@ Date pause ends
 `string`
 
 #### planPauseEndDate Constraints
+
+**date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")
+
+## Definitions group gateway3SubmissionHistory
+
+Reference this group by using
+
+```json
+{"$ref":"plans-case.schema.json#/$defs/gateway3SubmissionHistory"}
+```
+
+| Property                            | Type     | Required | Nullable       | Defined by                                                                                                                                                                     |
+| :---------------------------------- | :------- | :------- | :------------- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [id](#id-3)                         | `string` | Required | cannot be null | [Local Plans Case](plans-case-defs-gateway3submissionhistory-properties-id.md "plans-case.schema.json#/$defs/gateway3SubmissionHistory/properties/id")                         |
+| [decision](#decision)               | `string` | Optional | can be null    | [Local Plans Case](plans-case-defs-gateway3submissionhistory-properties-decision.md "plans-case.schema.json#/$defs/gateway3SubmissionHistory/properties/decision")             |
+| [completionDate](#completiondate-1) | `string` | Optional | can be null    | [Local Plans Case](plans-case-defs-gateway3submissionhistory-properties-completiondate.md "plans-case.schema.json#/$defs/gateway3SubmissionHistory/properties/completionDate") |
+| [submittedDate](#submitteddate)     | `string` | Optional | can be null    | [Local Plans Case](plans-case-defs-gateway3submissionhistory-properties-submitteddate.md "plans-case.schema.json#/$defs/gateway3SubmissionHistory/properties/submittedDate")   |
+
+### id
+
+CBOS Internal key of submission
+
+`id`
+
+* is required
+
+* Type: `string`
+
+* cannot be null
+
+* defined in: [Local Plans Case](plans-case-defs-gateway3submissionhistory-properties-id.md "plans-case.schema.json#/$defs/gateway3SubmissionHistory/properties/id")
+
+#### id Type
+
+`string`
+
+### decision
+
+Submission decision
+
+`decision`
+
+* is optional
+
+* Type: `string`
+
+* can be null
+
+* defined in: [Local Plans Case](plans-case-defs-gateway3submissionhistory-properties-decision.md "plans-case.schema.json#/$defs/gateway3SubmissionHistory/properties/decision")
+
+#### decision Type
+
+`string`
+
+#### decision Constraints
+
+**enum**: the value of this property must be equal to one of the following values:
+
+| Value                      | Explanation |
+| :------------------------- | :---------- |
+| `null`                     |             |
+| `"Proceed to examination"` |             |
+| `"Resubmission required"`  |             |
+
+### completionDate
+
+Date the LPA submitted this resubmission (set by the front office). Distinct from completionDate which is set by the back office when issuing a decision.
+
+`completionDate`
+
+* is optional
+
+* Type: `string`
+
+* can be null
+
+* defined in: [Local Plans Case](plans-case-defs-gateway3submissionhistory-properties-completiondate.md "plans-case.schema.json#/$defs/gateway3SubmissionHistory/properties/completionDate")
+
+#### completionDate Type
+
+`string`
+
+#### completionDate Constraints
+
+**date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")
+
+### submittedDate
+
+
+
+`submittedDate`
+
+* is optional
+
+* Type: `string`
+
+* can be null
+
+* defined in: [Local Plans Case](plans-case-defs-gateway3submissionhistory-properties-submitteddate.md "plans-case.schema.json#/$defs/gateway3SubmissionHistory/properties/submittedDate")
+
+#### submittedDate Type
+
+`string`
+
+#### submittedDate Constraints
 
 **date time**: the string must be a date time string, according to [RFC 3339, section 5.6](https://tools.ietf.org/html/rfc3339 "check the specification")

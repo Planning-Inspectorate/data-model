@@ -118,6 +118,8 @@
 
 * [Untitled object in Local Plans Case](./plans-case-defs-planpausehistory.md "History of plan pause(s)") – `plans-case.schema.json#/$defs/planPauseHistory`
 
+* [Untitled object in Local Plans Case](./plans-case-defs-gateway3submissionhistory.md "History of gateway3 submission(s)") – `plans-case.schema.json#/$defs/gateway3SubmissionHistory`
+
 * [Untitled object in NSIP Project](./nsip-project-defs-meeting.md "A meeting related to the project") – `nsip-project.schema.json#/$defs/meeting`
 
 * [Untitled object in NSIP Project](./nsip-project-defs-invoice.md "An invoice related to the project") – `nsip-project.schema.json#/$defs/invoice`

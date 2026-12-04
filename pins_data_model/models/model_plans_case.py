@@ -125,6 +125,39 @@ class PlanPauseHistory(BaseModel):
     """
 
 
+class Decision(Enum):
+    """
+    Submission decision
+    """
+
+    NoneType_None = None
+    Proceed_to_examination = "Proceed to examination"
+    Resubmission_required = "Resubmission required"
+
+
+class Gateway3SubmissionHistory(BaseModel):
+    """
+    History of gateway3 submission(s)
+    """
+
+    model_config = ConfigDict(
+        extra="forbid",
+    )
+    id: str
+    """
+    CBOS Internal key of submission
+    """
+    decision: Decision | None = None
+    """
+    Submission decision
+    """
+    completionDate: AwareDatetime | None = None
+    """
+    Date the LPA submitted this resubmission (set by the front office). Distinct from completionDate which is set by the back office when issuing a decision.
+    """
+    submittedDate: AwareDatetime | None = None
+
+
 class LocalPlansCase(BaseModel):
     """
     Local Plan case as defined for integration with the ODW
@@ -244,6 +277,10 @@ class LocalPlansCase(BaseModel):
     gateway3AssessorId: list[Inspector] | None = None
     """
     Gateway 3 Assessor inspector(s)
+    """
+    gateway3Submissions: list[Gateway3SubmissionHistory] | None = None
+    """
+    History of gateway3 submissions(s)
     """
     completionDate: AwareDatetime | None = None
     """

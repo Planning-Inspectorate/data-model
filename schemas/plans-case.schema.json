@@ -156,6 +156,13 @@
         "$ref": "#/$defs/inspector"
       }
     },
+    "gateway3Submissions": {
+      "type": ["array", "null"],
+      "description": "History of gateway3 submissions(s)",
+      "items": {
+        "$ref": "#/$defs/gateway3SubmissionHistory"
+      }
+    },
     "completionDate": {
       "type": ["string", "null"],
       "format": "date-time",
@@ -354,6 +361,32 @@
           "type": ["string", "null"],
           "format": "date-time",
           "description": "Date pause ends"
+        }
+      }
+    },
+    "gateway3SubmissionHistory": {
+      "type": "object",
+      "description": "History of gateway3 submission(s)",
+      "additionalProperties": false,
+      "required": ["id"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "CBOS Internal key of submission"
+        },
+        "decision": {
+          "type": ["string", "null"],
+          "description": "Submission decision",
+          "enum": [null, "Proceed to examination", "Resubmission required"]
+        },
+        "completionDate": {
+          "type": ["string", "null"],
+          "format": "date-time",
+          "description": "Date the LPA submitted this resubmission (set by the front office). Distinct from completionDate which is set by the back office when issuing a decision."
+        },
+        "submittedDate": {
+          "type": ["string", "null"],
+          "format": "date-time"
         }
       }
     }

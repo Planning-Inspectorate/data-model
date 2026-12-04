@@ -4585,6 +4585,10 @@ export interface LocalPlansCase {
    */
   gateway3AssessorId?: Inspector[] | null;
   /**
+   * History of gateway3 submissions(s)
+   */
+  gateway3Submissions?: Gateway3SubmissionHistory[] | null;
+  /**
    * Date Gateway3 completed
    */
   completionDate?: string | null;
@@ -4723,6 +4727,24 @@ export interface Inspector {
    * Date inspector disassociated with case
    */
   endDate?: string | null;
+}
+/**
+ * History of gateway3 submission(s)
+ */
+export interface Gateway3SubmissionHistory {
+  /**
+   * CBOS Internal key of submission
+   */
+  id: string;
+  /**
+   * Submission decision
+   */
+  decision?: null | 'Proceed to examination' | 'Resubmission required';
+  /**
+   * Date the LPA submitted this resubmission (set by the front office). Distinct from completionDate which is set by the back office when issuing a decision.
+   */
+  completionDate?: string | null;
+  submittedDate?: string | null;
 }
 /**
  * History of plan pause(s)

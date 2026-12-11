@@ -5,7 +5,7 @@
   "description": "Main application details for Crown Development Project",
   "type": "object",
   "additionalProperties": true,
-  "required": ["id", "reference", "createdDate", "type", "hasAgent"],
+  "required": ["id", "reference", "createdDate", "type", "hasAgent", "description", "containsDistressingContent"],
   "properties": {
     "id": {
       "type": "string",
@@ -131,7 +131,7 @@
         "Procedure choice",
         "Written representations",
         "Inquiry",
-        "Hearing/Inquiry date set",
+        "Hearing",
         "Final decision",
         null
       ]
@@ -186,8 +186,8 @@
       "description": "Is the site in green belt land"
     },
     "healthAndSafetyIssue": {
-      "type": ["boolean", "null"],
-      "description": "Does the Site has H&S Issue"
+      "type": ["string", "null"],
+      "description": "Description of health and safety issue(s)"
     },
     "applicationReceivedDate": {
       "type": ["string", "null"],
@@ -342,7 +342,7 @@
     "procedure": {
       "type": ["string", "null"],
       "description": "Name displayed to users",
-      "enum": ["Written Representations", "Hearing", "Inquiry", null]
+      "enum": ["Written representations", "Hearing", "Inquiry", null]
     },
     "procedureNotificationDate": {
       "type": ["string", "null"],

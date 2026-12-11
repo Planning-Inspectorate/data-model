@@ -125,7 +125,7 @@
     "withdrawalReason": {
       "type": ["string", "null"],
       "description": "Reason for the withdrawal",
-      "enum": ["Change of opinion", "Mistaken Submission", "Misunderstanding", "Personal Reasons", null]
+      "enum": ["Change of opinion", "Mistaken submission", "Misunderstanding", "Personal reasons", null]
     },
     "dateWithdrawn": {
       "type": ["string", "null"],

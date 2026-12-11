@@ -69,7 +69,7 @@ class ApplicationStage(Enum):
     Procedure_choice = "Procedure choice"
     Written_representations = "Written representations"
     Inquiry = "Inquiry"
-    Hearing_Inquiry_date_set = "Hearing/Inquiry date set"
+    Hearing = "Hearing"
     Final_decision = "Final decision"
     NoneType_None = None
 
@@ -128,7 +128,7 @@ class Procedure(Enum):
     Name displayed to users
     """
 
-    Written_Representations = "Written Representations"
+    Written_representations = "Written representations"
     Hearing = "Hearing"
     Inquiry = "Inquiry"
     NoneType_None = None
@@ -243,7 +243,7 @@ class CrownDevelopmentApplication(BaseModel):
     """
     Self-referencial for parent to children relationship
     """
-    description: str | None = None
+    description: str | None
     """
     Description of the project
     """
@@ -303,7 +303,7 @@ class CrownDevelopmentApplication(BaseModel):
     """
     Flags if a notNationallyImportant email has been sent
     """
-    containsDistressingContent: bool | None = None
+    containsDistressingContent: bool | None
     """
     Highlights the cases as containing distressing content
     """
@@ -319,9 +319,9 @@ class CrownDevelopmentApplication(BaseModel):
     """
     Is the site in green belt land
     """
-    healthAndSafetyIssue: bool | None = None
+    healthAndSafetyIssue: str | None = None
     """
-    Does the Site has H&S Issue
+    Description of health and safety issue(s)
     """
     applicationReceivedDate: AwareDatetime | None = None
     """

@@ -494,7 +494,7 @@ export const APPLICATION_STAGE = {
   ACCEPTED: 'Accepted',
   CONSULTATION: 'Consultation',
   FINAL_DECISION: 'Final decision',
-  HEARING_INQUIRY_DATE_SET: 'Hearing/Inquiry date set',
+  HEARING: 'Hearing',
   INQUIRY: 'Inquiry',
   PROCEDURE_CHOICE: 'Procedure choice',
   WRITTEN_REPRESENTATIONS: 'Written representations',
@@ -566,7 +566,7 @@ export const APPLICATION_EMAIL_STATUS = {
 export const APPLICATION_PROCEDURE = {
   HEARING: 'Hearing',
   INQUIRY: 'Inquiry',
-  WRITTEN_REPRESENTATIONS: 'Written Representations',
+  WRITTEN_REPRESENTATIONS: 'Written representations',
 } as const;
 
 export const APPLICATION_REPRESENTATION_STATUS = {
@@ -615,9 +615,9 @@ export const APPLICATION_TYPE = {
 
 export const APPLICATION_WITHDRAWAL_REASON = {
   CHANGE_OF_OPINION: 'Change of opinion',
-  MISTAKEN_SUBMISSION: 'Mistaken Submission',
+  MISTAKEN_SUBMISSION: 'Mistaken submission',
   MISUNDERSTANDING: 'Misunderstanding',
-  PERSONAL_REASONS: 'Personal Reasons',
+  PERSONAL_REASONS: 'Personal reasons',
 } as const;
 
 export const CASE_STAGE = {

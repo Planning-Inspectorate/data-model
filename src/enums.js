@@ -494,7 +494,7 @@ export const APPLICATION_STAGE = Object.freeze({
   ACCEPTED: 'Accepted',
   CONSULTATION: 'Consultation',
   FINAL_DECISION: 'Final decision',
-  HEARING_INQUIRY_DATE_SET: 'Hearing/Inquiry date set',
+  HEARING: 'Hearing',
   INQUIRY: 'Inquiry',
   PROCEDURE_CHOICE: 'Procedure choice',
   WRITTEN_REPRESENTATIONS: 'Written representations',
@@ -566,7 +566,7 @@ export const APPLICATION_EMAIL_STATUS = Object.freeze({
 export const APPLICATION_PROCEDURE = Object.freeze({
   HEARING: 'Hearing',
   INQUIRY: 'Inquiry',
-  WRITTEN_REPRESENTATIONS: 'Written Representations',
+  WRITTEN_REPRESENTATIONS: 'Written representations',
 });
 
 export const APPLICATION_REPRESENTATION_STATUS = Object.freeze({
@@ -615,9 +615,9 @@ export const APPLICATION_TYPE = Object.freeze({
 
 export const APPLICATION_WITHDRAWAL_REASON = Object.freeze({
   CHANGE_OF_OPINION: 'Change of opinion',
-  MISTAKEN_SUBMISSION: 'Mistaken Submission',
+  MISTAKEN_SUBMISSION: 'Mistaken submission',
   MISUNDERSTANDING: 'Misunderstanding',
-  PERSONAL_REASONS: 'Personal Reasons',
+  PERSONAL_REASONS: 'Personal reasons',
 });
 
 export const CASE_STAGE = Object.freeze({

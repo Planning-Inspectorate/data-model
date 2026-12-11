@@ -535,9 +535,9 @@ Reason for the withdrawal
 | Value                   | Explanation |
 | :---------------------- | :---------- |
 | `"Change of opinion"`   |             |
-| `"Mistaken Submission"` |             |
+| `"Mistaken submission"` |             |
 | `"Misunderstanding"`    |             |
-| `"Personal Reasons"`    |             |
+| `"Personal reasons"`    |             |
 | `null`                  |             |
 
 ## dateWithdrawn

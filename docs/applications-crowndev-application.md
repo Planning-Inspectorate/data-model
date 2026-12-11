@@ -13,7 +13,7 @@
 | [type](#type)                                                               | `string`  | Required | cannot be null | [Crown Development Application](applications-crowndev-application-properties-type.md "applications-crowndev-application.schema.json#/properties/type")                                                               |
 | [subType](#subtype)                                                         | `string`  | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-subtype.md "applications-crowndev-application.schema.json#/properties/subType")                                                         |
 | [linkedParentId](#linkedparentid)                                           | `string`  | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-linkedparentid.md "applications-crowndev-application.schema.json#/properties/linkedParentId")                                           |
-| [description](#description)                                                 | `string`  | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-description.md "applications-crowndev-application.schema.json#/properties/description")                                                 |
+| [description](#description)                                                 | `string`  | Required | can be null    | [Crown Development Application](applications-crowndev-application-properties-description.md "applications-crowndev-application.schema.json#/properties/description")                                                 |
 | [primaryLPACode](#primarylpacode)                                           | `string`  | Optional | cannot be null | [Crown Development Application](applications-crowndev-application-properties-primarylpacode.md "applications-crowndev-application.schema.json#/properties/primaryLPACode")                                           |
 | [secondaryLPACode](#secondarylpacode)                                       | `string`  | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-secondarylpacode.md "applications-crowndev-application.schema.json#/properties/secondaryLPACode")                                       |
 | [hasAgent](#hasagent)                                                       | `boolean` | Required | cannot be null | [Crown Development Application](applications-crowndev-application-properties-hasagent.md "applications-crowndev-application.schema.json#/properties/hasAgent")                                                       |
@@ -28,11 +28,11 @@
 | [nationallyImportant](#nationallyimportant)                                 | `boolean` | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-nationallyimportant.md "applications-crowndev-application.schema.json#/properties/nationallyImportant")                                 |
 | [nationallyImportantConfirmationDate](#nationallyimportantconfirmationdate) | `string`  | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-nationallyimportantconfirmationdate.md "applications-crowndev-application.schema.json#/properties/nationallyImportantConfirmationDate") |
 | [notNationallyImportantEmailSent](#notnationallyimportantemailsent)         | `boolean` | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-notnationallyimportantemailsent.md "applications-crowndev-application.schema.json#/properties/notNationallyImportantEmailSent")         |
-| [containsDistressingContent](#containsdistressingcontent)                   | `boolean` | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-containsdistressingcontent.md "applications-crowndev-application.schema.json#/properties/containsDistressingContent")                   |
+| [containsDistressingContent](#containsdistressingcontent)                   | `boolean` | Required | can be null    | [Crown Development Application](applications-crowndev-application-properties-containsdistressingcontent.md "applications-crowndev-application.schema.json#/properties/containsDistressingContent")                   |
 | [lpaReference](#lpareference)                                               | `string`  | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-lpareference.md "applications-crowndev-application.schema.json#/properties/lpaReference")                                               |
 | [category](#category)                                                       | `string`  | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-category.md "applications-crowndev-application.schema.json#/properties/category")                                                       |
 | [isGreenBelt](#isgreenbelt)                                                 | `boolean` | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-isgreenbelt.md "applications-crowndev-application.schema.json#/properties/isGreenBelt")                                                 |
-| [healthAndSafetyIssue](#healthandsafetyissue)                               | `boolean` | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-healthandsafetyissue.md "applications-crowndev-application.schema.json#/properties/healthAndSafetyIssue")                               |
+| [healthAndSafetyIssue](#healthandsafetyissue)                               | `string`  | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-healthandsafetyissue.md "applications-crowndev-application.schema.json#/properties/healthAndSafetyIssue")                               |
 | [applicationReceivedDate](#applicationreceiveddate)                         | `string`  | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-applicationreceiveddate.md "applications-crowndev-application.schema.json#/properties/applicationReceivedDate")                         |
 | [applicationReceivedDateEmailSent](#applicationreceiveddateemailsent)       | `boolean` | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-applicationreceiveddateemailsent.md "applications-crowndev-application.schema.json#/properties/applicationReceivedDateEmailSent")       |
 | [applicationAcceptedDate](#applicationaccepteddate)                         | `string`  | Optional | can be null    | [Crown Development Application](applications-crowndev-application-properties-applicationaccepteddate.md "applications-crowndev-application.schema.json#/properties/applicationAcceptedDate")                         |
@@ -257,7 +257,7 @@ Description of the project
 
 `description`
 
-* is optional
+* is required
 
 * Type: `string`
 
@@ -496,16 +496,16 @@ Current stage of the case (enum)
 
 **enum**: the value of this property must be equal to one of the following values:
 
-| Value                        | Explanation |
-| :--------------------------- | :---------- |
-| `"Accepted"`                 |             |
-| `"Consultation"`             |             |
-| `"Procedure choice"`         |             |
-| `"Written representations"`  |             |
-| `"Inquiry"`                  |             |
-| `"Hearing/Inquiry date set"` |             |
-| `"Final decision"`           |             |
-| `null`                       |             |
+| Value                       | Explanation |
+| :-------------------------- | :---------- |
+| `"Accepted"`                |             |
+| `"Consultation"`            |             |
+| `"Procedure choice"`        |             |
+| `"Written representations"` |             |
+| `"Inquiry"`                 |             |
+| `"Hearing"`                 |             |
+| `"Final decision"`          |             |
+| `null`                      |             |
 
 ## nationallyImportant
 
@@ -571,7 +571,7 @@ Highlights the cases as containing distressing content
 
 `containsDistressingContent`
 
-* is optional
+* is required
 
 * Type: `boolean`
 
@@ -664,13 +664,13 @@ Is the site in green belt land
 
 ## healthAndSafetyIssue
 
-Does the Site has H\&S Issue
+Description of health and safety issue(s)
 
 `healthAndSafetyIssue`
 
 * is optional
 
-* Type: `boolean`
+* Type: `string`
 
 * can be null
 
@@ -678,7 +678,7 @@ Does the Site has H\&S Issue
 
 ### healthAndSafetyIssue Type
 
-`boolean`
+`string`
 
 ## applicationReceivedDate
 
@@ -1382,7 +1382,7 @@ Name displayed to users
 
 | Value                       | Explanation |
 | :-------------------------- | :---------- |
-| `"Written Representations"` |             |
+| `"Written representations"` |             |
 | `"Hearing"`                 |             |
 | `"Inquiry"`                 |             |
 | `null`                      |             |

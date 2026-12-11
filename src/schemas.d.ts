@@ -2288,7 +2288,7 @@ export interface CrownDevelopmentApplication {
   /**
    * Description of the project
    */
-  description?: string | null;
+  description: string | null;
   /**
    * Primary Planning Body code
    */
@@ -2352,7 +2352,7 @@ export interface CrownDevelopmentApplication {
     | 'Procedure choice'
     | 'Written representations'
     | 'Inquiry'
-    | 'Hearing/Inquiry date set'
+    | 'Hearing'
     | 'Final decision'
     | null;
   /**
@@ -2370,7 +2370,7 @@ export interface CrownDevelopmentApplication {
   /**
    * Highlights the cases as containing distressing content
    */
-  containsDistressingContent?: boolean | null;
+  containsDistressingContent: boolean | null;
   /**
    * LPA cross reference. Reference number for the case as known by the Local Planning Authority (LPA)
    */
@@ -2402,9 +2402,9 @@ export interface CrownDevelopmentApplication {
    */
   isGreenBelt?: boolean | null;
   /**
-   * Does the Site has H&S Issue
+   * Description of health and safety issue(s)
    */
-  healthAndSafetyIssue?: boolean | null;
+  healthAndSafetyIssue?: string | null;
   /**
    * Date the application was received
    */
@@ -2536,7 +2536,7 @@ export interface CrownDevelopmentApplication {
   /**
    * Name displayed to users
    */
-  procedure?: 'Written Representations' | 'Hearing' | 'Inquiry' | null;
+  procedure?: 'Written representations' | 'Hearing' | 'Inquiry' | null;
   procedureNotificationDate?: string | null;
   eventDate?: string | null;
   eventPrepDuration?: number | null;
@@ -2823,7 +2823,7 @@ export interface CaseworkRepresentationSchema {
   /**
    * Reason for the withdrawal
    */
-  withdrawalReason?: 'Change of opinion' | 'Mistaken Submission' | 'Misunderstanding' | 'Personal Reasons' | null;
+  withdrawalReason?: 'Change of opinion' | 'Mistaken submission' | 'Misunderstanding' | 'Personal reasons' | null;
   /**
    * Date the representation was withdrawn
    */

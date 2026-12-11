@@ -62,9 +62,9 @@ class WithdrawalReason(Enum):
     """
 
     Change_of_opinion = "Change of opinion"
-    Mistaken_Submission = "Mistaken Submission"
+    Mistaken_submission = "Mistaken submission"
     Misunderstanding = "Misunderstanding"
-    Personal_Reasons = "Personal Reasons"
+    Personal_reasons = "Personal reasons"
     NoneType_None = None
 
 

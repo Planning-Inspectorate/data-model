@@ -30,7 +30,7 @@
     "jsonc-parser": "^3.3.1"
   },
   "devDependencies": {
-    "@adobe/jsonschema2md": "^8.0.3",
+    "@adobe/jsonschema2md": "^9.3.0",
     "@azure/identity": "^4.13.0",
     "@azure/service-bus": "^7.9.1",
     "@commitlint/cli": "^21.0.0",
@@ -51,7 +51,7 @@
     "prettier-plugin-organize-imports": "^4.3.0",
     "prettier-plugin-prisma": "^5.0.0",
     "rollup": "^4.44.2",
-    "semantic-release": "^25.0.1"
+    "semantic-release": "^26.0.2"
   },
   "publishConfig": {
     "access": "public"

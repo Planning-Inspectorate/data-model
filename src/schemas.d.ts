@@ -665,6 +665,7 @@ export interface AppealGroupCCase {
     | 'silage_and_slurry'
     | 'sssi'
     | 'affordable_housing'
+    | 's78_minerals'
     | null;
   /**
    * The date the appeal was withdrawn by the appellant

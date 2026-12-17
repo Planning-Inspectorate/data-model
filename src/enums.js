@@ -491,6 +491,16 @@ export const APPEAL_VIRUS_CHECK_STATUS = Object.freeze({
   SCANNED: 'scanned',
 });
 
+export const APPLICATION_PHASE = Object.freeze({
+  APPLICATION: 'Application',
+  PRE_APPLICATION: 'Pre-application',
+});
+
+export const APPLICATION_PHASE_ID = Object.freeze({
+  APPLICATION: 'application',
+  PRE_APPLICATION: 'pre-application',
+});
+
 export const APPLICATION_STAGE = Object.freeze({
   ACCEPTED: 'Accepted',
   CONSULTATION: 'Consultation',
@@ -564,6 +574,12 @@ export const APPLICATION_EMAIL_STATUS = Object.freeze({
   TEMPORARY_FAILURE: 'Temporary failure',
 });
 
+export const APPLICATION_PRE_APPLICATION_ADVICE_ID = Object.freeze({
+  COUNCIL: 'council',
+  NO: 'no',
+  PINS: 'pins',
+});
+
 export const APPLICATION_PROCEDURE = Object.freeze({
   HEARING: 'Hearing',
   INQUIRY: 'Inquiry',
@@ -586,6 +602,243 @@ export const APPLICATION_REPRESENTED_TYPE = Object.freeze({
   A_PERSON: 'A person',
   AN_ORGANISATION_OR_CHARITY_I_DO_NOT_WORK_OR_VOLUNTEER_FOR: 'An organisation or charity I do not work or volunteer for',
   AN_ORGANISATION_OR_CHARITY_I_WORK_OR_VOLUNTEER_FOR: 'An organisation or charity I work or volunteer for',
+});
+
+export const APPLICATION_S_62_A_APPLICANT_TYPE_ID = Object.freeze({
+  INDIVIDUAL: 'individual',
+  ORGANISATION: 'organisation',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_CATEGORY = Object.freeze({
+  MAJOR_DEVELOPMENT_BUILDINGS_OVER_1000_SQUARE_METRES: 'Major Development Buildings over 1000 square metres',
+  MAJOR_DEVELOPMENT_DEVELOPMENT_OF_A_SITE_ABOVE_1_HECTARE: 'Major Development Development of a site above 1 hectare',
+  MAJOR_DEVELOPMENT_DWELLINGS_NUMBERING_10_OR_MORE: 'Major Development Dwellings numbering 10 or more',
+  MAJOR_DEVELOPMENT_DWELLINGS_OF_0_5_HECTARE_OR_MORE: 'Major Development Dwellings of 0.5 hectare or more',
+  MAJOR_DEVELOPMENT_MINERALS: 'Major Development Minerals',
+  MAJOR_DEVELOPMENT_OTHER: 'Major Development Other',
+  MAJOR_DEVELOPMENT_WASTE: 'Major Development Waste',
+  NON_MAJOR_DEVELOPMENT_BUILDINGS_LESS_THAN_1000_SQUARE_METRES: 'Non-Major Development Buildings less than 1000 square metres',
+  NON_MAJOR_DEVELOPMENT_CHANGE_OF_USE: 'Non-Major Development Change of use',
+  NON_MAJOR_DEVELOPMENT_DEVELOPMENT_OF_A_SITE_LESS_THAN_1_HECTARE: 'Non-Major Development Development of a site less than 1 hectare',
+  NON_MAJOR_DEVELOPMENT_DWELLINGS_NUMBERING_BETWEEN_1_AND_9: 'Non-Major Development Dwellings numbering between 1 and 9',
+  NON_MAJOR_DEVELOPMENT_DWELLINGS_OF_LESS_THAN_0_5_HECTARE: 'Non-Major Development Dwellings of less than 0.5 hectare',
+  NON_MAJOR_DEVELOPMENT_LISTED_BUILDING_CONSENT_TO_ALTER_EXTEND: 'Non-Major Development Listed building consent to alter/extend',
+  NON_MAJOR_DEVELOPMENT_LISTED_BUILDING_CONSENT_TO_DEMOLISH: 'Non-Major Development Listed building consent to demolish',
+  NON_MAJOR_DEVELOPMENT_OTHER: 'Non-Major Development Other',
+  NON_MAJOR_DEVELOPMENT_RELEVANT_DEMOLITION: 'Non-Major Development Relevant demolition',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_CATEGORY_ID = Object.freeze({
+  MAJOR_BUILDINGS_OVER_1000_SQM: 'major-buildings-over-1000-sqm',
+  MAJOR_DEVELOPMENT_SITE_1_HA_PLUS: 'major-development-site-1ha-plus',
+  MAJOR_DWELLINGS_0_5_HA_PLUS: 'major-dwellings-0.5ha-plus',
+  MAJOR_DWELLINGS_10_PLUS: 'major-dwellings-10-plus',
+  MAJOR_MINERALS: 'major-minerals',
+  MAJOR_OTHER: 'major-other',
+  MAJOR_WASTE: 'major-waste',
+  NON_MAJOR_BUILDINGS_UNDER_1000_SQM: 'non-major-buildings-under-1000-sqm',
+  NON_MAJOR_CHANGE_OF_USE: 'non-major-change-of-use',
+  NON_MAJOR_DEVELOPMENT_SITE_1_HA_LESS: 'non-major-development-site-1ha-less',
+  NON_MAJOR_DWELLINGS_0_5_HA_LESS: 'non-major-dwellings-0.5ha-less',
+  NON_MAJOR_DWELLINGS_1_9: 'non-major-dwellings-1-9',
+  NON_MAJOR_LISTED_BUILDING_CONSENT_ALTER: 'non-major-listed-building-consent-alter',
+  NON_MAJOR_LISTED_BUILDING_CONSENT_DEMOLISH: 'non-major-listed-building-consent-demolish',
+  NON_MAJOR_OTHER: 'non-major-other',
+  NON_MAJOR_RELEVANT_DEMOLITION: 'non-major-relevant-demolition',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_CLASSIFICATION = Object.freeze({
+  MAJOR: 'Major',
+  NON_MAJOR: 'Non-major',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_CLASSIFICATION_ID = Object.freeze({
+  MAJOR: 'major',
+  NON_MAJOR: 'non-major',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_DECISION_OUTCOME = Object.freeze({
+  GRANTED_WITH_CONDITIONS: 'Granted with conditions',
+  REFUSED: 'Refused',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_DECISION_OUTCOME_ID = Object.freeze({
+  GRANTED_WITH_CONDITIONS: 'granted-with-conditions',
+  REFUSED: 'refused',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_OUTCOME_TYPE = Object.freeze({
+  DECISION: 'Decision',
+  RECOMMENDATION: 'Recommendation',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_OUTCOME_TYPE_ID = Object.freeze({
+  DECISION: 'decision',
+  RECOMMENDATION: 'recommendation',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_PROCEDURE = Object.freeze({
+  HEARING: 'Hearing',
+  INQUIRY: 'Inquiry',
+  WRITTEN_REPRESENTATIONS: 'Written representations',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_PROCEDURE_ID = Object.freeze({
+  HEARING: 'hearing',
+  WRITTEN_REPS: 'written-reps',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_SPECIALISM = Object.freeze({
+  ARCHITECTURE_DESIGN: 'Architecture design',
+  GYPSY_AND_TRAVELLER: 'Gypsy and traveller',
+  HISTORIC_HERITAGE: 'Historic heritage',
+  MINERALS: 'Minerals',
+  RENEWABLE_ENERGY_WIND_FARMS: 'Renewable energy/ wind farms',
+  SHOPPING: 'Shopping',
+  TRANSPORT: 'Transport',
+  TREE_PRESERVATION_ORDER: 'Tree preservation order',
+  WASTE: 'Waste',
+  WATER: 'Water',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_SPECIALISM_ID = Object.freeze({
+  ARCHITECTURE_DESIGN: 'architecture-design',
+  GYPSY_AND_TRAVELLER: 'gypsy-and-traveller',
+  HISTORIC_HERITAGE: 'historic-heritage',
+  MINERALS: 'minerals',
+  RENEWABLE_ENERGY_WIND_FARMS: 'renewable-energy-wind-farms',
+  SHOPPING: 'shopping',
+  TRANSPORT: 'transport',
+  TREE_PRESERVATION_ORDER: 'tree-preservation-order',
+  WASTE: 'waste',
+  WATER: 'water',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_STAGE = Object.freeze({
+  CONSULTATION: 'Consultation',
+  DECISION: 'Decision',
+  HEARING: 'Hearing',
+  PROCEDURE_DECISION: 'Procedure decision',
+  VALIDATION: 'Validation',
+  WRITTEN_REPRESENTATIONS: 'Written representations',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_STAGE_ID = Object.freeze({
+  CONSULTATION: 'consultation',
+  DECISION: 'decision',
+  HEARING: 'hearing',
+  PROCEDURE_DECISION: 'procedure-decision',
+  VALIDATION: 'validation',
+  WRITTEN_REPRESENTATIONS: 'written-representations',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_STATUS = Object.freeze({
+  ADVICE_ISSUED: 'Advice issued',
+  APPLICATION_ON_HOLD_AWAITING_FURTHER_INFORMATION: 'Application on hold awaiting further information',
+  CHARGING_SCHEDULE_ISSUED: 'Charging schedule issued',
+  CLOSED: 'Closed',
+  CLOSED_INVALID: 'Closed - invalid',
+  CLOSED_OPENED_IN_ERROR: 'Closed - opened in error',
+  CONSULTATION_PERIOD_OPEN: 'Consultation period open',
+  DECIDED: 'Decided',
+  DECISION_AWAITED: 'Decision awaited',
+  DECLINED_TO_DETERMINE: 'Declined to determine',
+  HEARING_DATE_SET: 'Hearing date set',
+  IN_PROGRESS: 'In progress',
+  INVALID: 'Invalid',
+  INVOICE_ISSUED: 'Invoice issued',
+  LPA_COMMENTS_INVITED: 'LPA comments invited',
+  NEW: 'New',
+  PRE_NOTIFIED: 'Pre-notified',
+  PROCEED_CONFIRMED_BY_APPLICANT: 'Proceed - confirmed by applicant',
+  RECEIVED: 'Received',
+  REDETERMINED: 'Redetermined',
+  REPORT_AWAITED: 'Report awaited',
+  REPORT_SENT_TO_DECISION_BRANCH: 'Report sent to decision branch',
+  UNDER_HIGH_COURT_TEAM: 'Under High Court Team',
+  VALIDATION: 'Validation',
+  WITHDRAWN: 'Withdrawn',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_STATUS_ID = Object.freeze({
+  ADVICE_ISSUED: 'advice-issued',
+  CHARGING_SCHEDULE_ISSUED: 'charging-schedule-issued',
+  CLOSED: 'closed',
+  CLOSED_INVALID: 'closed-invalid',
+  CLOSED_OPENED_IN_ERROR: 'closed-opened-in-error',
+  CONSULTATION_PERIOD_OPEN: 'consultation-period-open',
+  DECIDED: 'decided',
+  DECISION_AWAITED: 'decision-awaited',
+  DECLINED_TO_DETERMINE: 'declined-to-determine',
+  HEARING_DATE_SET: 'hearing-date-set',
+  IN_PROGRESS: 'in-progress',
+  INVALID: 'invalid',
+  INVOICE_ISSUED: 'invoice-issued',
+  LPA_COMMENTS_INVITED: 'lpa-comments-invited',
+  NEW: 'new',
+  ON_HOLD: 'on-hold',
+  PRE_NOTIFIED: 'pre-notified',
+  PROCEED_CONFIRMED_BY_APPLICANT: 'proceed-confirmed-by-applicant',
+  RECEIVED: 'received',
+  REDETERMINED: 'redetermined',
+  REPORT_AWAITED: 'report-awaited',
+  REPORT_SENT_TO_DECISION_BRANCH: 'report-sent-to-decision-branch',
+  UNDER_HIGH_COURT_TEAM: 'under-high-court-team',
+  VALIDATION: 'validation',
+  WITHDRAWN: 'withdrawn',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_SUB_TYPE = Object.freeze({
+  LISTED_BUILDING_CONSENT_LBC: 'Listed building consent (LBC)',
+  PLANNING_PERMISSION: 'Planning permission',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_SUB_TYPE_ID = Object.freeze({
+  LISTED_BUILDING_CONSENT: 'listed-building-consent',
+  PLANNING_PERMISSION: 'planning-permission',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_TYPE = Object.freeze({
+  APPROVAL_OF_RESERVED_MATTERS_FOLLOWING_OUTLINE_APPROVAL: 'Approval of reserved matters following outline approval',
+  OUTLINE_PLANNING_PERMISSION_WITH_ALL_MATTERS_RESERVED: 'Outline planning permission with all matters reserved',
+  OUTLINE_PLANNING_PERMISSION_WITH_SOME_MATTERS_RESERVED: 'Outline planning permission with some matters reserved',
+  PLANNING_PERMISSION: 'Planning permission',
+  PLANNING_PERMISSION_AND_LISTED_BUILDING_CONSENT_LBC_FOR_ALTERATIONS_EXTENSION_OR_DEMOLITION_OF_A_LISTED_BUILDING: 'Planning permission and listed building consent (LBC) for alterations, extension or demolition of a listed building',
+});
+
+export const APPLICATION_S_62_A_APPLICATION_TYPE_ID = Object.freeze({
+  APPROVAL_OF_RESERVED_MATTERS: 'approval-of-reserved-matters',
+  OUTLINE_PLANNING_PERMISSION_ALL_RESERVED: 'outline-planning-permission-all-reserved',
+  OUTLINE_PLANNING_PERMISSION_SOME_RESERVED: 'outline-planning-permission-some-reserved',
+  PLANNING_PERMISSION: 'planning-permission',
+  PLANNING_PERMISSION_AND_LISTED_BUILDING_CONSENT: 'planning-permission-and-listed-building-consent',
+});
+
+export const APPLICATION_S_62_A_INSPECTOR_BAND = Object.freeze({
+  1: '1',
+  2: '2',
+  3: '3',
+});
+
+export const APPLICATION_S_62_A_INSPECTOR_BAND_ID = Object.freeze({
+  BAND_1: 'band-1',
+  BAND_2: 'band-2',
+  BAND_3: 'band-3',
+});
+
+export const APPLICATION_S_62_A_SITE_AREA_ORIGINAL_UNIT_ID = Object.freeze({
+  HECTARES: 'hectares',
+  METRES_SQUARED: 'metres-squared',
+});
+
+export const APPLICATION_S_62_A_SITE_VISIT_TYPE = Object.freeze({
+  ACCESS_REQUIRED_SITE_VISIT_ARSV: 'Access required site visit (ARSV)',
+  UNACCOMPANIED_SITE_VISIT_USV: 'Unaccompanied site visit (USV)',
+});
+
+export const APPLICATION_S_62_A_SITE_VISIT_TYPE_ID = Object.freeze({
+  ACCESS_REQUIRED: 'access-required',
+  UNACCOMPANIED: 'unaccompanied',
 });
 
 export const APPLICATION_SUB_TYPE = Object.freeze({

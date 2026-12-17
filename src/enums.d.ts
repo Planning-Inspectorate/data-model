@@ -490,6 +490,16 @@ export const APPEAL_VIRUS_CHECK_STATUS = {
   SCANNED: 'scanned',
 } as const;
 
+export const APPLICATION_PHASE = {
+  APPLICATION: 'Application',
+  PRE_APPLICATION: 'Pre-application',
+} as const;
+
+export const APPLICATION_PHASE_ID = {
+  APPLICATION: 'application',
+  PRE_APPLICATION: 'pre-application',
+} as const;
+
 export const APPLICATION_STAGE = {
   ACCEPTED: 'Accepted',
   CONSULTATION: 'Consultation',
@@ -563,6 +573,12 @@ export const APPLICATION_EMAIL_STATUS = {
   TEMPORARY_FAILURE: 'Temporary failure',
 } as const;
 
+export const APPLICATION_PRE_APPLICATION_ADVICE_ID = {
+  COUNCIL: 'council',
+  NO: 'no',
+  PINS: 'pins',
+} as const;
+
 export const APPLICATION_PROCEDURE = {
   HEARING: 'Hearing',
   INQUIRY: 'Inquiry',
@@ -585,6 +601,243 @@ export const APPLICATION_REPRESENTED_TYPE = {
   A_PERSON: 'A person',
   AN_ORGANISATION_OR_CHARITY_I_DO_NOT_WORK_OR_VOLUNTEER_FOR: 'An organisation or charity I do not work or volunteer for',
   AN_ORGANISATION_OR_CHARITY_I_WORK_OR_VOLUNTEER_FOR: 'An organisation or charity I work or volunteer for',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICANT_TYPE_ID = {
+  INDIVIDUAL: 'individual',
+  ORGANISATION: 'organisation',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_CATEGORY = {
+  MAJOR_DEVELOPMENT_BUILDINGS_OVER_1000_SQUARE_METRES: 'Major Development Buildings over 1000 square metres',
+  MAJOR_DEVELOPMENT_DEVELOPMENT_OF_A_SITE_ABOVE_1_HECTARE: 'Major Development Development of a site above 1 hectare',
+  MAJOR_DEVELOPMENT_DWELLINGS_NUMBERING_10_OR_MORE: 'Major Development Dwellings numbering 10 or more',
+  MAJOR_DEVELOPMENT_DWELLINGS_OF_0_5_HECTARE_OR_MORE: 'Major Development Dwellings of 0.5 hectare or more',
+  MAJOR_DEVELOPMENT_MINERALS: 'Major Development Minerals',
+  MAJOR_DEVELOPMENT_OTHER: 'Major Development Other',
+  MAJOR_DEVELOPMENT_WASTE: 'Major Development Waste',
+  NON_MAJOR_DEVELOPMENT_BUILDINGS_LESS_THAN_1000_SQUARE_METRES: 'Non-Major Development Buildings less than 1000 square metres',
+  NON_MAJOR_DEVELOPMENT_CHANGE_OF_USE: 'Non-Major Development Change of use',
+  NON_MAJOR_DEVELOPMENT_DEVELOPMENT_OF_A_SITE_LESS_THAN_1_HECTARE: 'Non-Major Development Development of a site less than 1 hectare',
+  NON_MAJOR_DEVELOPMENT_DWELLINGS_NUMBERING_BETWEEN_1_AND_9: 'Non-Major Development Dwellings numbering between 1 and 9',
+  NON_MAJOR_DEVELOPMENT_DWELLINGS_OF_LESS_THAN_0_5_HECTARE: 'Non-Major Development Dwellings of less than 0.5 hectare',
+  NON_MAJOR_DEVELOPMENT_LISTED_BUILDING_CONSENT_TO_ALTER_EXTEND: 'Non-Major Development Listed building consent to alter/extend',
+  NON_MAJOR_DEVELOPMENT_LISTED_BUILDING_CONSENT_TO_DEMOLISH: 'Non-Major Development Listed building consent to demolish',
+  NON_MAJOR_DEVELOPMENT_OTHER: 'Non-Major Development Other',
+  NON_MAJOR_DEVELOPMENT_RELEVANT_DEMOLITION: 'Non-Major Development Relevant demolition',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_CATEGORY_ID = {
+  MAJOR_BUILDINGS_OVER_1000_SQM: 'major-buildings-over-1000-sqm',
+  MAJOR_DEVELOPMENT_SITE_1_HA_PLUS: 'major-development-site-1ha-plus',
+  MAJOR_DWELLINGS_0_5_HA_PLUS: 'major-dwellings-0.5ha-plus',
+  MAJOR_DWELLINGS_10_PLUS: 'major-dwellings-10-plus',
+  MAJOR_MINERALS: 'major-minerals',
+  MAJOR_OTHER: 'major-other',
+  MAJOR_WASTE: 'major-waste',
+  NON_MAJOR_BUILDINGS_UNDER_1000_SQM: 'non-major-buildings-under-1000-sqm',
+  NON_MAJOR_CHANGE_OF_USE: 'non-major-change-of-use',
+  NON_MAJOR_DEVELOPMENT_SITE_1_HA_LESS: 'non-major-development-site-1ha-less',
+  NON_MAJOR_DWELLINGS_0_5_HA_LESS: 'non-major-dwellings-0.5ha-less',
+  NON_MAJOR_DWELLINGS_1_9: 'non-major-dwellings-1-9',
+  NON_MAJOR_LISTED_BUILDING_CONSENT_ALTER: 'non-major-listed-building-consent-alter',
+  NON_MAJOR_LISTED_BUILDING_CONSENT_DEMOLISH: 'non-major-listed-building-consent-demolish',
+  NON_MAJOR_OTHER: 'non-major-other',
+  NON_MAJOR_RELEVANT_DEMOLITION: 'non-major-relevant-demolition',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_CLASSIFICATION = {
+  MAJOR: 'Major',
+  NON_MAJOR: 'Non-major',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_CLASSIFICATION_ID = {
+  MAJOR: 'major',
+  NON_MAJOR: 'non-major',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_DECISION_OUTCOME = {
+  GRANTED_WITH_CONDITIONS: 'Granted with conditions',
+  REFUSED: 'Refused',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_DECISION_OUTCOME_ID = {
+  GRANTED_WITH_CONDITIONS: 'granted-with-conditions',
+  REFUSED: 'refused',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_OUTCOME_TYPE = {
+  DECISION: 'Decision',
+  RECOMMENDATION: 'Recommendation',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_OUTCOME_TYPE_ID = {
+  DECISION: 'decision',
+  RECOMMENDATION: 'recommendation',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_PROCEDURE = {
+  HEARING: 'Hearing',
+  INQUIRY: 'Inquiry',
+  WRITTEN_REPRESENTATIONS: 'Written representations',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_PROCEDURE_ID = {
+  HEARING: 'hearing',
+  WRITTEN_REPS: 'written-reps',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_SPECIALISM = {
+  ARCHITECTURE_DESIGN: 'Architecture design',
+  GYPSY_AND_TRAVELLER: 'Gypsy and traveller',
+  HISTORIC_HERITAGE: 'Historic heritage',
+  MINERALS: 'Minerals',
+  RENEWABLE_ENERGY_WIND_FARMS: 'Renewable energy/ wind farms',
+  SHOPPING: 'Shopping',
+  TRANSPORT: 'Transport',
+  TREE_PRESERVATION_ORDER: 'Tree preservation order',
+  WASTE: 'Waste',
+  WATER: 'Water',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_SPECIALISM_ID = {
+  ARCHITECTURE_DESIGN: 'architecture-design',
+  GYPSY_AND_TRAVELLER: 'gypsy-and-traveller',
+  HISTORIC_HERITAGE: 'historic-heritage',
+  MINERALS: 'minerals',
+  RENEWABLE_ENERGY_WIND_FARMS: 'renewable-energy-wind-farms',
+  SHOPPING: 'shopping',
+  TRANSPORT: 'transport',
+  TREE_PRESERVATION_ORDER: 'tree-preservation-order',
+  WASTE: 'waste',
+  WATER: 'water',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_STAGE = {
+  CONSULTATION: 'Consultation',
+  DECISION: 'Decision',
+  HEARING: 'Hearing',
+  PROCEDURE_DECISION: 'Procedure decision',
+  VALIDATION: 'Validation',
+  WRITTEN_REPRESENTATIONS: 'Written representations',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_STAGE_ID = {
+  CONSULTATION: 'consultation',
+  DECISION: 'decision',
+  HEARING: 'hearing',
+  PROCEDURE_DECISION: 'procedure-decision',
+  VALIDATION: 'validation',
+  WRITTEN_REPRESENTATIONS: 'written-representations',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_STATUS = {
+  ADVICE_ISSUED: 'Advice issued',
+  APPLICATION_ON_HOLD_AWAITING_FURTHER_INFORMATION: 'Application on hold awaiting further information',
+  CHARGING_SCHEDULE_ISSUED: 'Charging schedule issued',
+  CLOSED: 'Closed',
+  CLOSED_INVALID: 'Closed - invalid',
+  CLOSED_OPENED_IN_ERROR: 'Closed - opened in error',
+  CONSULTATION_PERIOD_OPEN: 'Consultation period open',
+  DECIDED: 'Decided',
+  DECISION_AWAITED: 'Decision awaited',
+  DECLINED_TO_DETERMINE: 'Declined to determine',
+  HEARING_DATE_SET: 'Hearing date set',
+  IN_PROGRESS: 'In progress',
+  INVALID: 'Invalid',
+  INVOICE_ISSUED: 'Invoice issued',
+  LPA_COMMENTS_INVITED: 'LPA comments invited',
+  NEW: 'New',
+  PRE_NOTIFIED: 'Pre-notified',
+  PROCEED_CONFIRMED_BY_APPLICANT: 'Proceed - confirmed by applicant',
+  RECEIVED: 'Received',
+  REDETERMINED: 'Redetermined',
+  REPORT_AWAITED: 'Report awaited',
+  REPORT_SENT_TO_DECISION_BRANCH: 'Report sent to decision branch',
+  UNDER_HIGH_COURT_TEAM: 'Under High Court Team',
+  VALIDATION: 'Validation',
+  WITHDRAWN: 'Withdrawn',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_STATUS_ID = {
+  ADVICE_ISSUED: 'advice-issued',
+  CHARGING_SCHEDULE_ISSUED: 'charging-schedule-issued',
+  CLOSED: 'closed',
+  CLOSED_INVALID: 'closed-invalid',
+  CLOSED_OPENED_IN_ERROR: 'closed-opened-in-error',
+  CONSULTATION_PERIOD_OPEN: 'consultation-period-open',
+  DECIDED: 'decided',
+  DECISION_AWAITED: 'decision-awaited',
+  DECLINED_TO_DETERMINE: 'declined-to-determine',
+  HEARING_DATE_SET: 'hearing-date-set',
+  IN_PROGRESS: 'in-progress',
+  INVALID: 'invalid',
+  INVOICE_ISSUED: 'invoice-issued',
+  LPA_COMMENTS_INVITED: 'lpa-comments-invited',
+  NEW: 'new',
+  ON_HOLD: 'on-hold',
+  PRE_NOTIFIED: 'pre-notified',
+  PROCEED_CONFIRMED_BY_APPLICANT: 'proceed-confirmed-by-applicant',
+  RECEIVED: 'received',
+  REDETERMINED: 'redetermined',
+  REPORT_AWAITED: 'report-awaited',
+  REPORT_SENT_TO_DECISION_BRANCH: 'report-sent-to-decision-branch',
+  UNDER_HIGH_COURT_TEAM: 'under-high-court-team',
+  VALIDATION: 'validation',
+  WITHDRAWN: 'withdrawn',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_SUB_TYPE = {
+  LISTED_BUILDING_CONSENT_LBC: 'Listed building consent (LBC)',
+  PLANNING_PERMISSION: 'Planning permission',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_SUB_TYPE_ID = {
+  LISTED_BUILDING_CONSENT: 'listed-building-consent',
+  PLANNING_PERMISSION: 'planning-permission',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_TYPE = {
+  APPROVAL_OF_RESERVED_MATTERS_FOLLOWING_OUTLINE_APPROVAL: 'Approval of reserved matters following outline approval',
+  OUTLINE_PLANNING_PERMISSION_WITH_ALL_MATTERS_RESERVED: 'Outline planning permission with all matters reserved',
+  OUTLINE_PLANNING_PERMISSION_WITH_SOME_MATTERS_RESERVED: 'Outline planning permission with some matters reserved',
+  PLANNING_PERMISSION: 'Planning permission',
+  PLANNING_PERMISSION_AND_LISTED_BUILDING_CONSENT_LBC_FOR_ALTERATIONS_EXTENSION_OR_DEMOLITION_OF_A_LISTED_BUILDING: 'Planning permission and listed building consent (LBC) for alterations, extension or demolition of a listed building',
+} as const;
+
+export const APPLICATION_S_62_A_APPLICATION_TYPE_ID = {
+  APPROVAL_OF_RESERVED_MATTERS: 'approval-of-reserved-matters',
+  OUTLINE_PLANNING_PERMISSION_ALL_RESERVED: 'outline-planning-permission-all-reserved',
+  OUTLINE_PLANNING_PERMISSION_SOME_RESERVED: 'outline-planning-permission-some-reserved',
+  PLANNING_PERMISSION: 'planning-permission',
+  PLANNING_PERMISSION_AND_LISTED_BUILDING_CONSENT: 'planning-permission-and-listed-building-consent',
+} as const;
+
+export const APPLICATION_S_62_A_INSPECTOR_BAND = {
+  1: '1',
+  2: '2',
+  3: '3',
+} as const;
+
+export const APPLICATION_S_62_A_INSPECTOR_BAND_ID = {
+  BAND_1: 'band-1',
+  BAND_2: 'band-2',
+  BAND_3: 'band-3',
+} as const;
+
+export const APPLICATION_S_62_A_SITE_AREA_ORIGINAL_UNIT_ID = {
+  HECTARES: 'hectares',
+  METRES_SQUARED: 'metres-squared',
+} as const;
+
+export const APPLICATION_S_62_A_SITE_VISIT_TYPE = {
+  ACCESS_REQUIRED_SITE_VISIT_ARSV: 'Access required site visit (ARSV)',
+  UNACCOMPANIED_SITE_VISIT_USV: 'Unaccompanied site visit (USV)',
+} as const;
+
+export const APPLICATION_S_62_A_SITE_VISIT_TYPE_ID = {
+  ACCESS_REQUIRED: 'access-required',
+  UNACCOMPANIED: 'unaccompanied',
 } as const;
 
 export const APPLICATION_SUB_TYPE = {

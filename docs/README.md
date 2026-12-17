@@ -62,6 +62,8 @@
 
 * [S51 Advice](./s51-advice.md "Section 51 Advice schema") – `s51-advice.schema.json`
 
+* [S62A Application](./applications-s62a-application.md "Main application details for a Section 62A application") – `s62a-application.schema.json`
+
 * [Service User](./service-user.md "Service User of the planning inspectorate") – `service-user.schema.json`
 
 * [nsip-subscription](./nsip-subscription.md "Subscribers are a subset of Service Users, part of the PINS Data Model") – `nsip-subscription.schema.json`
@@ -128,6 +130,30 @@
 
 * [Untitled object in PINS Inspector](./pins-inspector-defs-specialism.md) – `pins-inspector.schema.json#/$defs/specialism`
 
+* [Untitled object in S62A Application](./applications-s62a-application-defs-applicantparty.md) – `s62a-application.schema.json#/$defs/applicantParty`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-agentparty.md) – `s62a-application.schema.json#/$defs/agentParty`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-othercontactparty.md) – `s62a-application.schema.json#/$defs/otherContactParty`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-s62aorganisation.md) – `s62a-application.schema.json#/$defs/s62aOrganisation`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-s62acontact.md) – `s62a-application.schema.json#/$defs/s62aContact`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-siteaddress.md) – `s62a-application.schema.json#/$defs/siteAddress`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-inspector.md) – `s62a-application.schema.json#/$defs/inspector`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-wastetype.md) – `s62a-application.schema.json#/$defs/wasteType`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-housing.md) – `s62a-application.schema.json#/$defs/housing`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-floorspace.md) – `s62a-application.schema.json#/$defs/floorspace`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-floorspacearea.md) – `s62a-application.schema.json#/$defs/floorspaceArea`
+
+* [Untitled object in S62A Application](./applications-s62a-application-defs-vehicleparking.md) – `s62a-application.schema.json#/$defs/vehicleParking`
+
 ### Arrays
 
 * [Untitled array in Appeal Representation](./appeal-representation-properties-documentids.md "An array of documentIds") – `appeal-representation.schema.json#/properties/documentIds`
@@ -169,6 +195,26 @@
 * [Untitled array in Representation](./nsip-representation-properties-attachmentids.md) – `nsip-representation.schema.json#/properties/attachmentIds`
 
 * [Untitled array in S51 Advice](./s51-advice-properties-attachmentids.md) – `s51-advice.schema.json#/properties/attachmentIds`
+
+* [Untitled array in S62A Application](./applications-s62a-application-properties-applicants.md "Applicant parties associated with the application") – `s62a-application.schema.json#/properties/applicants`
+
+* [Untitled array in S62A Application](./applications-s62a-application-properties-agents.md "Agent parties associated with the application") – `s62a-application.schema.json#/properties/agents`
+
+* [Untitled array in S62A Application](./applications-s62a-application-properties-othercontacts.md "Other contacts associated with the application, including interested parties, statutory consultees, councillors and other contact roles") – `s62a-application.schema.json#/properties/otherContacts`
+
+* [Untitled array in S62A Application](./applications-s62a-application-properties-inspectors.md "Inspectors associated with the application") – `s62a-application.schema.json#/properties/inspectors`
+
+* [Untitled array in S62A Application](./applications-s62a-application-properties-wastetypes.md "Waste information associated with the application") – `s62a-application.schema.json#/properties/wasteTypes`
+
+* [Untitled array in S62A Application](./applications-s62a-application-properties-housing.md "Residential housing information associated with the application") – `s62a-application.schema.json#/properties/housing`
+
+* [Untitled array in S62A Application](./applications-s62a-application-properties-floorspace.md "Non-residential floorspace information associated with the application") – `s62a-application.schema.json#/properties/floorspace`
+
+* [Untitled array in S62A Application](./applications-s62a-application-defs-floorspace-properties-areas.md) – `s62a-application.schema.json#/$defs/floorspace/properties/areas`
+
+* [Untitled array in S62A Application](./applications-s62a-application-properties-vehicleparking.md "Vehicle parking information associated with the application") – `s62a-application.schema.json#/properties/vehicleParking`
+
+* [Untitled array in S62A Application](./applications-s62a-application-defs-s62aorganisation-properties-contacts.md) – `s62a-application.schema.json#/$defs/s62aOrganisation/properties/contacts`
 
 ## Version Note
 

@@ -1220,6 +1220,7 @@ Sub-type categorization for generic/low-volume appeals
 | `"silage_and_slurry"`           |             |
 | `"sssi"`                        |             |
 | `"affordable_housing"`          |             |
+| `"s78_minerals"`                |             |
 | `null`                          |             |
 
 ## caseWithdrawnDate

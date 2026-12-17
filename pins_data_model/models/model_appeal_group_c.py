@@ -182,6 +182,7 @@ class CaseSubType(Enum):
     silage_and_slurry = "silage_and_slurry"
     sssi = "sssi"
     affordable_housing = "affordable_housing"
+    s78_minerals = "s78_minerals"
     NoneType_None = None
 
 

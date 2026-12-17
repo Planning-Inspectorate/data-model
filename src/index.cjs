@@ -231,6 +231,7 @@ const APPEAL_CASE_SUB_TYPE = Object.freeze({
   ENVIRONMENTAL_PERMITTING: 'environmental_permitting',
   HAZARDOUS_SUBSTANCES: 'hazardous_substances',
   MARINE_LICENSING: 'marine_licensing',
+  S_78_MINERALS: 's78_minerals',
   SILAGE_AND_SLURRY: 'silage_and_slurry',
   SSSI: 'sssi',
   WASTE_CARRIERS: 'waste_carriers',

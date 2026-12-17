@@ -255,6 +255,7 @@ describe('appeal-group-c.schema.json', () => {
 			'silage_and_slurry',
 			'sssi',
 			'affordable_housing',
+			's78_minerals',
 			null
 		];
 

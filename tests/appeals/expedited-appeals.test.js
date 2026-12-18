@@ -11,7 +11,7 @@ const expeditedAppealPayload = {
 	caseReference: '7000001',
 	submissionId: '7f45748c-2342-4b59-b934-ad6183e8d834',
 	caseStatus: 'validation',
-	caseType: 'S',
+	caseType: 'W',
 	caseProcedure: 'writtenPart1', // New procedure type
 	lpaCode: 'Q9999',
 	caseOfficerId: 'officer-1',

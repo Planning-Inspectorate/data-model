@@ -404,4 +404,22 @@ describe(schema, () => {
 			assert.strictEqual(validationResult, false, 'Expected invalid caseStatus value to fail validation');
 		});
 	});
+
+	describe('caseType schema validation (Group A - HAS)', () => {
+		it('should accept Group A caseType values', () => {
+			for (const caseType of ['D', 'Z', 'ZA', 'ZP']) {
+				const test = structuredClone(appealHas);
+				test.caseType = caseType;
+				assert.strictEqual(ajv.validate(schema, test), true, `Expected caseType "${caseType}" to be valid`);
+			}
+		});
+
+		it('should reject non-Group A caseType values', () => {
+			for (const caseType of ['W', 'ENV', 'INVALID']) {
+				const test = structuredClone(appealHas);
+				test.caseType = caseType;
+				assert.strictEqual(ajv.validate(schema, test), false, `Expected caseType "${caseType}" to be invalid`);
+			}
+		});
+	});
 });

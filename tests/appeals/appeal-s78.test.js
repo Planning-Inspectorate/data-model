@@ -11,7 +11,7 @@ const appealS78 = {
 	caseReference: 'exercitation dolore',
 	submissionId: null,
 	caseStatus: 'transferred',
-	caseType: 'D',
+	caseType: 'W',
 	caseProcedure: 'inquiry',
 	lpaCode: 'pariatur cillum non',
 	caseOfficerId: null,
@@ -267,13 +267,22 @@ describe(schema, () => {
 		assert.strictEqual(validationResult, true);
 	});
 
-	const groupBAppealTypes = ['C', 'F', 'G', 'H', 'W', 'X', 'Y', 'Z'];
+	const groupBAppealTypes = ['C', 'F', 'G', 'H', 'W', 'X', 'Y'];
 	groupBAppealTypes.forEach((appealType) => {
 		it(`should support group B appeal type ${appealType}`, () => {
 			const test = structuredClone(appealS78);
 			test.caseType = appealType;
 			const validationResult = ajv.validate(schema, test);
 			assert.strictEqual(validationResult, true);
+		});
+	});
+
+	['D', 'Z', 'ENV'].forEach((appealType) => {
+		it(`should reject non-group B appeal type ${appealType}`, () => {
+			const test = structuredClone(appealS78);
+			test.caseType = appealType;
+			const validationResult = ajv.validate(schema, test);
+			assert.strictEqual(validationResult, false);
 		});
 	});
 

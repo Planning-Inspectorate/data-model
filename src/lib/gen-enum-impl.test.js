@@ -140,6 +140,31 @@ describe('gen-enum-impl', () => {
 			];
 			assert.throws(() => generateEnumMap(enums), { message: /used by multiple schemas/ });
 		});
+		it('should allow multiple subsets of an existing superset', () => {
+			const enums = [
+				{
+					schemaName: 'appeal-0.schema.json',
+					key: 'key5',
+					values: ['enum-1', 'enum-2', 'enum-3', 'enum-4']
+				},
+				{
+					schemaName: 'appeal-1.schema.json',
+					key: 'key5',
+					values: ['enum-1', 'enum-2']
+				},
+				{
+					schemaName: 'appeal-2.schema.json',
+					key: 'key5',
+					values: ['enum-3', 'enum-4']
+				}
+			];
+			const map = generateEnumMap(enums);
+			assert.deepStrictEqual(map, {
+				appeal_key5: ['enum-1', 'enum-2', 'enum-3', 'enum-4'],
+				'appeal-1_key5': ['enum-1', 'enum-2'],
+				'appeal-2_key5': ['enum-3', 'enum-4']
+			});
+		});
 	});
 
 	describe('collectEnumProps', () => {

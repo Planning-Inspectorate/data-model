@@ -432,27 +432,7 @@ export interface AppealGroupCCase {
   /**
    * Internal letter code for appeal types
    */
-  caseType:
-    | 'C'
-    | 'D'
-    | 'F'
-    | 'G'
-    | 'H'
-    | 'L'
-    | 'Q'
-    | 'S'
-    | 'V'
-    | 'W'
-    | 'X'
-    | 'Y'
-    | 'Z'
-    | 'ZA'
-    | 'ZP'
-    | 'TPO'
-    | 'TRN'
-    | 'HH'
-    | 'HR'
-    | 'ENV';
+  caseType: 'ENV' | 'G' | 'L' | 'Q' | 'HR' | 'HH' | 'TPO' | 'TRN';
   /**
    * The processing status for the appeal
    */
@@ -747,27 +727,7 @@ export type AppealHASCase = (GridReference | SiteAddress) & {
   /**
    * The internal code for an appeal type, e.g. D (Householder)
    */
-  caseType:
-    | 'C'
-    | 'D'
-    | 'F'
-    | 'G'
-    | 'H'
-    | 'L'
-    | 'Q'
-    | 'S'
-    | 'V'
-    | 'W'
-    | 'X'
-    | 'Y'
-    | 'Z'
-    | 'ZA'
-    | 'ZP'
-    | 'TPO'
-    | 'TRN'
-    | 'HH'
-    | 'HR'
-    | 'ENV';
+  caseType: 'D' | 'Z' | 'ZA' | 'ZP';
   /**
    * The type of procedure for the appeal
    */
@@ -1397,27 +1357,7 @@ export type AppealS78Case = (GridReference | SiteAddress) & {
   /**
    * The internal code for an appeal type, e.g. D (Householder)
    */
-  caseType:
-    | 'C'
-    | 'D'
-    | 'F'
-    | 'G'
-    | 'H'
-    | 'L'
-    | 'Q'
-    | 'S'
-    | 'V'
-    | 'W'
-    | 'X'
-    | 'Y'
-    | 'Z'
-    | 'ZA'
-    | 'ZP'
-    | 'TPO'
-    | 'TRN'
-    | 'HH'
-    | 'HR'
-    | 'ENV';
+  caseType: 'C' | 'F' | 'G' | 'H' | 'W' | 'X' | 'Y';
   /**
    * The type of procedure for the appeal
    */

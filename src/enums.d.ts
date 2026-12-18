@@ -5,6 +5,17 @@ export const ADDRESS_TYPE = {
   SITE: 'site',
 } as const;
 
+export const APPEAL_GROUP_C_CASE_TYPE = {
+  ENV: 'ENV',
+  G: 'G',
+  HH: 'HH',
+  HR: 'HR',
+  L: 'L',
+  Q: 'Q',
+  TPO: 'TPO',
+  TRN: 'TRN',
+} as const;
+
 export const APPEAL_HAS_CASE_DECISION_OUTCOME = {
   ALLOWED: 'allowed',
   DISMISSED: 'dismissed',
@@ -30,6 +41,13 @@ export const APPEAL_HAS_CASE_STATUS = {
   WITHDRAWN: 'withdrawn',
 } as const;
 
+export const APPEAL_HAS_CASE_TYPE = {
+  D: 'D',
+  Z: 'Z',
+  ZA: 'ZA',
+  ZP: 'ZP',
+} as const;
+
 export const APPEAL_HAS_TYPE_OF_PLANNING_APPLICATION = {
   ADVERTISEMENT: 'advertisement',
   FULL_APPEAL: 'full-appeal',
@@ -42,6 +60,16 @@ export const APPEAL_HAS_TYPE_OF_PLANNING_APPLICATION = {
   PRIOR_APPROVAL: 'prior-approval',
   REMOVAL_OR_VARIATION_OF_CONDITIONS: 'removal-or-variation-of-conditions',
   RESERVED_MATTERS: 'reserved-matters',
+} as const;
+
+export const APPEAL_S_78_CASE_TYPE = {
+  C: 'C',
+  F: 'F',
+  G: 'G',
+  H: 'H',
+  W: 'W',
+  X: 'X',
+  Y: 'Y',
 } as const;
 
 export const APPEAL_UNDER_ACT_SECTION = {

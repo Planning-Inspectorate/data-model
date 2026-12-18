@@ -5,6 +5,17 @@ export const ADDRESS_TYPE = Object.freeze({
   SITE: 'site',
 });
 
+export const APPEAL_GROUP_C_CASE_TYPE = Object.freeze({
+  ENV: 'ENV',
+  G: 'G',
+  HH: 'HH',
+  HR: 'HR',
+  L: 'L',
+  Q: 'Q',
+  TPO: 'TPO',
+  TRN: 'TRN',
+});
+
 export const APPEAL_HAS_CASE_DECISION_OUTCOME = Object.freeze({
   ALLOWED: 'allowed',
   DISMISSED: 'dismissed',
@@ -30,6 +41,13 @@ export const APPEAL_HAS_CASE_STATUS = Object.freeze({
   WITHDRAWN: 'withdrawn',
 });
 
+export const APPEAL_HAS_CASE_TYPE = Object.freeze({
+  D: 'D',
+  Z: 'Z',
+  ZA: 'ZA',
+  ZP: 'ZP',
+});
+
 export const APPEAL_HAS_TYPE_OF_PLANNING_APPLICATION = Object.freeze({
   ADVERTISEMENT: 'advertisement',
   FULL_APPEAL: 'full-appeal',
@@ -42,6 +60,16 @@ export const APPEAL_HAS_TYPE_OF_PLANNING_APPLICATION = Object.freeze({
   PRIOR_APPROVAL: 'prior-approval',
   REMOVAL_OR_VARIATION_OF_CONDITIONS: 'removal-or-variation-of-conditions',
   RESERVED_MATTERS: 'reserved-matters',
+});
+
+export const APPEAL_S_78_CASE_TYPE = Object.freeze({
+  C: 'C',
+  F: 'F',
+  G: 'G',
+  H: 'H',
+  W: 'W',
+  X: 'X',
+  Y: 'Y',
 });
 
 export const APPEAL_UNDER_ACT_SECTION = Object.freeze({

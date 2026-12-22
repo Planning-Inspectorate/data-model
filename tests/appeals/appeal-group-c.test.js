@@ -10,7 +10,7 @@ const baseAppealGroupC = {
 	caseId: 600123,
 	caseReference: '6000001',
 	caseStatus: 'validation',
-	caseType: 'W',
+	caseType: 'ENV',
 	caseProcedure: 'hearing',
 	lpaCode: 'Q9999',
 	caseOfficerId: 'officer-123',
@@ -345,35 +345,16 @@ describe('appeal-group-c.schema.json', () => {
 		const ajv = setupAjv();
 		const testCase = structuredClone(baseAppealGroupC);
 
-		const validCaseTypes = [
-			'C',
-			'D',
-			'F',
-			'G',
-			'H',
-			'L',
-			'Q',
-			'S',
-			'V',
-			'W',
-			'X',
-			'Y',
-			'Z',
-			'ZA',
-			'ZP',
-			'TPO',
-			'TRN',
-			'HH',
-			'HR',
-			'ENV'
-		];
+		const validCaseTypes = ['ENV', 'G', 'L', 'Q', 'HR', 'HH', 'TPO', 'TRN'];
 
 		for (const caseType of validCaseTypes) {
 			testCase.caseType = caseType;
 			assert.strictEqual(ajv.validate(schema, testCase), true, `caseType ${caseType} should be valid`);
 		}
 
-		testCase.caseType = 'INVALID_CODE';
-		assert.strictEqual(ajv.validate(schema, testCase), false);
+		for (const invalidCaseType of ['W', 'D', 'HGW', 'INVALID_CODE']) {
+			testCase.caseType = invalidCaseType;
+			assert.strictEqual(ajv.validate(schema, testCase), false, `caseType ${invalidCaseType} should be invalid`);
+		}
 	});
 });

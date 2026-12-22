@@ -13,26 +13,14 @@ class CaseType(StrEnum):
     Internal letter code for appeal types
     """
 
-    C = "C"
-    D = "D"
-    F = "F"
+    ENV = "ENV"
     G = "G"
-    H = "H"
     L = "L"
     Q = "Q"
-    S = "S"
-    V = "V"
-    W = "W"
-    X = "X"
-    Y = "Y"
-    Z = "Z"
-    ZA = "ZA"
-    ZP = "ZP"
+    HR = "HR"
+    HH = "HH"
     TPO = "TPO"
     TRN = "TRN"
-    HH = "HH"
-    HR = "HR"
-    ENV = "ENV"
 
 
 class CaseStatus(StrEnum):

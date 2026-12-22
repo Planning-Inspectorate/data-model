@@ -75,8 +75,8 @@ export function generateEnumMap(enums) {
 					`Enums ${existingEnumProps.key} from ${existingEnumProps.schemaName} and ${e.key} from ${e.schemaName} have the same name but one is not a superset of the other`
 				);
 			}
-			// and only allow one duplicate
-			if (duplicateKeys.has(key)) {
+			// only allow multiple duplicates if existing enum is already the superset (multiple subsets of one superset)
+			if (duplicateKeys.has(key) && setIndex === 2) {
 				throw new Error(
 					`enum ${e.key} is used by multiple schemas, including ${existingEnumProps.schemaName} and ${e.schemaName}`
 				);

@@ -41,25 +41,12 @@ class CaseType(StrEnum):
     """
 
     C = "C"
-    D = "D"
     F = "F"
     G = "G"
     H = "H"
-    L = "L"
-    Q = "Q"
-    S = "S"
-    V = "V"
     W = "W"
     X = "X"
     Y = "Y"
-    Z = "Z"
-    ZA = "ZA"
-    ZP = "ZP"
-    TPO = "TPO"
-    TRN = "TRN"
-    HH = "HH"
-    HR = "HR"
-    ENV = "ENV"
 
 
 class CaseProcedure(Enum):

@@ -1,0 +1,1254 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "s62a-application.schema.json",
+  "title": "S62A Application",
+  "description": "Main application details for a Section 62A application",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "id",
+    "reference",
+    "applicationTypeId",
+    "description",
+    "hasSecondaryLpa",
+    "hasAgent",
+    "expectedSubmissionDate",
+    "createdDate"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Internal S62A case identifier.",
+      "example": "AAAAAAAA-1234-1234-1234-AAAAAAAAAAAA"
+    },
+    "reference": {
+      "type": "string",
+      "description": "External S62A case reference.",
+      "example": "S62A/2026/12345"
+    },
+    "historicalReference": {
+      "type": ["string", "null"]
+    },
+    "preApplicationCaseId": {
+      "type": ["string", "null"]
+    },
+    "preApplicationAdviceId": {
+      "type": ["string", "null"],
+      "enum": ["pins", "council", "no", null]
+    },
+    "preApplicationReference": {
+      "type": ["string", "null"]
+    },
+    "applicationPhaseId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying applicationPhase.",
+      "enum": ["pre-application", "application", null]
+    },
+    "applicationPhase": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to applicationPhaseId.",
+      "enum": ["Pre-application", "Application", null]
+    },
+    "s62aApplicationTypeId": {
+      "type": "string",
+      "description": "Application type ID from the shared ApplicationType reference table (S62aCase.typeId). Not the pre-application/application phase.",
+      "enum": [
+        "planning-permission",
+        "outline-planning-permission-some-reserved",
+        "outline-planning-permission-all-reserved",
+        "approval-of-reserved-matters",
+        "planning-permission-and-listed-building-consent"
+      ]
+    },
+    "s62aApplicationType": {
+      "type": ["string", "null"],
+      "enum": [
+        "Planning permission",
+        "Outline planning permission with some matters reserved",
+        "Outline planning permission with all matters reserved",
+        "Approval of reserved matters following outline approval",
+        "Planning permission and listed building consent (LBC) for alterations, extension or demolition of a listed building",
+        null
+      ]
+    },
+    "s62aApplicationSubTypeId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying s62aApplicationSubType.",
+      "enum": ["planning-permission", "listed-building-consent", null]
+    },
+    "s62aApplicationSubType": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to s62aApplicationSubTypeId.",
+      "enum": ["Planning permission", "Listed building consent (LBC)", null]
+    },
+    "s62aApplicationClassificationId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying s62aApplicationClassification.",
+      "enum": ["major", "non-major", null]
+    },
+    "s62aApplicationClassification": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to s62aApplicationClassificationId.",
+      "enum": ["Major", "Non-major", null]
+    },
+    "s62aApplicationCategoryId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying s62aApplicationCategory.",
+      "enum": [
+        "major-buildings-over-1000-sqm",
+        "major-development-site-1ha-plus",
+        "major-dwellings-10-plus",
+        "major-dwellings-0.5ha-plus",
+        "major-minerals",
+        "major-waste",
+        "major-other",
+        "non-major-buildings-under-1000-sqm",
+        "non-major-development-site-1ha-less",
+        "non-major-dwellings-1-9",
+        "non-major-dwellings-0.5ha-less",
+        "non-major-change-of-use",
+        "non-major-relevant-demolition",
+        "non-major-other",
+        "non-major-listed-building-consent-alter",
+        "non-major-listed-building-consent-demolish",
+        null
+      ]
+    },
+    "s62aApplicationCategory": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to s62aApplicationCategoryId.",
+      "enum": [
+        "Major Development Buildings over 1000 square metres",
+        "Major Development Development of a site above 1 hectare",
+        "Major Development Dwellings numbering 10 or more",
+        "Major Development Dwellings of 0.5 hectare or more",
+        "Major Development Minerals",
+        "Major Development Waste",
+        "Major Development Other",
+        "Non-Major Development Buildings less than 1000 square metres",
+        "Non-Major Development Development of a site less than 1 hectare",
+        "Non-Major Development Dwellings numbering between 1 and 9",
+        "Non-Major Development Dwellings of less than 0.5 hectare",
+        "Non-Major Development Change of use",
+        "Non-Major Development Relevant demolition",
+        "Non-Major Development Other",
+        "Non-Major Development Listed building consent to alter/extend",
+        "Non-Major Development Listed building consent to demolish",
+        null
+      ]
+    },
+    "description": {
+      "type": "string",
+      "description": "Description of the proposed development."
+    },
+    "likelyIssues": {
+      "type": ["string", "null"]
+    },
+    "s62aApplicationProcedureId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying s62aApplicationProcedure.",
+      "enum": ["written-reps", "hearing", null]
+    },
+    "s62aApplicationProcedure": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to s62aApplicationProcedureId.",
+      "enum": ["Written representations", "Hearing", "Inquiry", null]
+    },
+    "s62aApplicationStatusId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying applicationStatus.",
+      "enum": [
+        "in-progress",
+        "redetermined",
+        "under-high-court-team",
+        "new",
+        "validation",
+        "invalid",
+        "consultation-period-open",
+        "hearing-date-set",
+        "on-hold",
+        "report-awaited",
+        "report-sent-to-decision-branch",
+        "decision-awaited",
+        "decided",
+        "withdrawn",
+        "declined-to-determine",
+        "closed-invalid",
+        "closed-opened-in-error",
+        "pre-notified",
+        "received",
+        "charging-schedule-issued",
+        "proceed-confirmed-by-applicant",
+        "lpa-comments-invited",
+        "advice-issued",
+        "invoice-issued",
+        "closed",
+        null
+      ]
+    },
+    "s62aApplicationStatus": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to applicationStatusId.",
+      "enum": [
+        "In progress",
+        "Redetermined",
+        "Under High Court Team",
+        "New",
+        "Validation",
+        "Invalid",
+        "Consultation period open",
+        "Hearing date set",
+        "Application on hold awaiting further information",
+        "Report awaited",
+        "Report sent to decision branch",
+        "Decision awaited",
+        "Decided",
+        "Withdrawn",
+        "Declined to determine",
+        "Closed - invalid",
+        "Closed - opened in error",
+        "Pre-notified",
+        "Received",
+        "Charging schedule issued",
+        "Proceed - confirmed by applicant",
+        "LPA comments invited",
+        "Advice issued",
+        "Invoice issued",
+        "Closed",
+        null
+      ]
+    },
+    "s62aApplicationStageId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying applicationStage.",
+      "enum": [
+        "validation",
+        "consultation",
+        "procedure-decision",
+        "written-representations",
+        "hearing",
+        "decision",
+        null
+      ]
+    },
+    "s62aApplicationStage": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to applicationStageId.",
+      "enum": [
+        "Validation",
+        "Consultation",
+        "Procedure decision",
+        "Written representations",
+        "Hearing",
+        "Decision",
+        null
+      ]
+    },
+    "s62aApplicationSpecialismId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying applicationSpecialism.",
+      "enum": [
+        "architecture-design",
+        "gypsy-and-traveller",
+        "historic-heritage",
+        "minerals",
+        "renewable-energy-wind-farms",
+        "shopping",
+        "tree-preservation-order",
+        "transport",
+        "waste",
+        "water",
+        null
+      ]
+    },
+    "s62aApplicationSpecialism": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to applicationSpecialismId.",
+      "enum": [
+        "Architecture design",
+        "Gypsy and traveller",
+        "Historic heritage",
+        "Minerals",
+        "Renewable energy/ wind farms",
+        "Shopping",
+        "Tree preservation order",
+        "Transport",
+        "Waste",
+        "Water",
+        null
+      ]
+    },
+    "s62aInspectorBandId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying inspectorBand.",
+      "enum": ["band-1", "band-2", "band-3", null]
+    },
+    "s62aInspectorBand": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to inspectorBandId.",
+      "enum": ["1", "2", "3", null]
+    },
+    "s62aApplicationOutcomeTypeId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying applicationOutcomeType.",
+      "enum": ["decision", "recommendation", null]
+    },
+    "s62aApplicationOutcomeType": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to applicationOutcomeTypeId.",
+      "enum": ["Decision", "Recommendation", null]
+    },
+    "s62aApplicationDecisionOutcomeId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying s62aApplicationDecisionOutcome.",
+      "enum": ["granted-with-conditions", "refused", null]
+    },
+    "s62aApplicationDecisionOutcome": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to s62aApplicationDecisionOutcomeId.",
+      "enum": ["Granted with conditions", "Refused", null]
+    },
+    "primaryLPACode": {
+      "type": ["string", "null"]
+    },
+    "secondaryLPACode": {
+      "type": ["string", "null"]
+    },
+    "hasSecondaryLpa": {
+      "type": "boolean"
+    },
+    "lpaReference": {
+      "type": ["string", "null"]
+    },
+    "primaryLPAContactId": {
+      "type": ["string", "null"]
+    },
+    "secondaryLpaContactId": {
+      "type": ["string", "null"]
+    },
+    "s62aApplicantTypeId": {
+      "type": ["string", "null"],
+      "enum": ["organisation", "individual", null]
+    },
+    "applicants": {
+      "type": "array",
+      "description": "Applicant parties associated with the application.",
+      "items": {
+        "$ref": "#/$defs/applicantParty"
+      }
+    },
+    "hasAgent": {
+      "type": "boolean"
+    },
+    "agents": {
+      "type": "array",
+      "description": "Agent parties associated with the application.",
+      "items": {
+        "$ref": "#/$defs/agentParty"
+      }
+    },
+    "otherContacts": {
+      "type": "array",
+      "description": "Other contacts associated with the application, including interested parties, statutory consultees, councillors and other contact roles.",
+      "items": {
+        "$ref": "#/$defs/otherContactParty"
+      }
+    },
+    "siteAddress": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/siteAddress"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "description": "Site address details."
+    },
+    "siteEasting": {
+      "type": ["string", "null"]
+    },
+    "siteNorthing": {
+      "type": ["string", "null"]
+    },
+    "s62aSiteAreaOriginalUnitId": {
+      "type": ["string", "null"],
+      "enum": ["hectares", "metres-squared", null]
+    },
+    "expectedSubmissionDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "siteAreaInSquareMetres": {
+      "type": ["number", "null"]
+    },
+    "siteIsVisibleFromPublicLand": {
+      "type": ["boolean", "null"]
+    },
+    "bngExempt": {
+      "type": ["boolean", "null"]
+    },
+    "healthAndSafetyIssue": {
+      "type": ["string", "null"]
+    },
+    "isGreenBelt": {
+      "type": ["boolean", "null"]
+    },
+    "listedBuildingReference": {
+      "type": ["string", "null"]
+    },
+    "representationsPeriodEndDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "representationsPeriodStartDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "representationsPublishDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "eiaScreening": {
+      "type": ["boolean", "null"]
+    },
+    "eiaScreeningOutcome": {
+      "type": ["boolean", "null"]
+    },
+    "isWasteManagementDevelopment": {
+      "type": ["boolean", "null"]
+    },
+    "wasteActivitiesDescription": {
+      "type": ["string", "null"]
+    },
+    "pressNoticePlaced": {
+      "type": ["boolean", "null"]
+    },
+    "pressNoticeReference": {
+      "type": ["string", "null"]
+    },
+    "pressNoticeCost": {
+      "type": ["number", "null"]
+    },
+    "cilLiable": {
+      "type": ["boolean", "null"]
+    },
+    "cilAmount": {
+      "type": ["number", "null"]
+    },
+    "inspectors": {
+      "type": "array",
+      "description": "Inspectors associated with the application.",
+      "items": {
+        "$ref": "#/$defs/inspector"
+      }
+    },
+    "assessorInspectorId": {
+      "type": ["string", "null"]
+    },
+    "caseOfficerId": {
+      "type": ["string", "null"]
+    },
+    "planningOfficerId": {
+      "type": ["string", "null"]
+    },
+    "readerId": {
+      "type": ["string", "null"]
+    },
+    "updatedById": {
+      "type": ["string", "null"]
+    },
+    "createdDate": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updatedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "notificationReceivedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "applicationReceivedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "applicationAcknowledgedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "furtherInformationRequestedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "agreedForAdditionalInformationDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "applicationValidDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "validLettersSentDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "lpaQuestionnaireSentDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "lpaQuestionnaireReceivedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "targetPublishDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "publishDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "pressNoticeDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "neighboursNotifiedByLpaDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "lpaInterestedPartiesDeadlineDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "siteNoticeByLpaDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "interestedPartiesPressNoticeDeadlineDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "mineralApplicationsDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "interimFindingsDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "reconsultationDetailsSentDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "reconsultationDetailsDeadlineDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "s106SubmittedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "targetDecisionDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "extendedTargetDecisionDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "recoveredDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "withdrawnDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "turnedAwayDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "environmentalStatementReceivedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "preApplicationReceivedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "preApplicationAdviceIssuedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "decisionDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "recoveredReportSentDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "hasPreApplicationFee": {
+      "type": ["boolean", "null"]
+    },
+    "preApplicationFee": {
+      "type": ["number", "null"]
+    },
+    "customerNumber": {
+      "type": ["string", "null"]
+    },
+    "chargingScheduleSentDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "invoiceDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "preApplicationFeeReceivedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "hasApplicationFee": {
+      "type": ["boolean", "null"]
+    },
+    "applicationFee": {
+      "type": ["number", "null"]
+    },
+    "applicationFeeReceivedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "eligibleForFeeRefund": {
+      "type": ["boolean", "null"]
+    },
+    "applicationFeeRefundAmount": {
+      "type": ["number", "null"]
+    },
+    "applicationFeeRefundDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "procedureNotificationDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "hearingDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "prepDuration": {
+      "type": ["number", "null"]
+    },
+    "sittingDuration": {
+      "type": ["number", "null"]
+    },
+    "reportingDuration": {
+      "type": ["number", "null"]
+    },
+    "venue": {
+      "type": ["string", "null"]
+    },
+    "notificationDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "additionalMeetingDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "issuesReportingPublishedDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "siteVisitDate": {
+      "type": ["string", "null"],
+      "format": "date-time"
+    },
+    "s62aSiteVisitTypeId": {
+      "type": ["string", "null"],
+      "description": "Source database value identifying siteVisitType.",
+      "enum": ["access-required", "unaccompanied", null]
+    },
+    "s62aSiteVisitType": {
+      "type": ["string", "null"],
+      "description": "Display name corresponding to siteVisitTypeId.",
+      "enum": ["Access required site visit (ARSV)", "Unaccompanied site visit (USV)", null]
+    },
+    "wasteTypes": {
+      "type": "array",
+      "description": "Waste information associated with the application.",
+      "items": {
+        "$ref": "#/$defs/wasteType"
+      }
+    },
+    "hasResidentialUnitsChange": {
+      "type": ["boolean", "null"]
+    },
+    "hasExistingHousing": {
+      "type": ["boolean", "null"]
+    },
+    "hasProposedHousing": {
+      "type": ["boolean", "null"]
+    },
+    "housing": {
+      "type": "array",
+      "description": "Residential housing information associated with the application.",
+      "items": {
+        "$ref": "#/$defs/housing"
+      }
+    },
+    "hasNonResidentialFloorspaceChange": {
+      "type": ["boolean", "null"]
+    },
+    "floorspace": {
+      "type": "array",
+      "description": "Non-residential floorspace information associated with the application.",
+      "items": {
+        "$ref": "#/$defs/floorspace"
+      }
+    },
+    "vehicleParking": {
+      "type": "array",
+      "description": "Vehicle parking information associated with the application.",
+      "items": {
+        "$ref": "#/$defs/vehicleParking"
+      }
+    }
+  },
+  "$defs": {
+    "applicantParty": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "roleTypeId": {
+          "type": "string",
+          "enum": ["applicant"],
+          "description": "Source database value identifying the role of the party in relation to the application."
+        },
+        "roleType": {
+          "type": "string",
+          "enum": ["Applicant"],
+          "description": "Display value corresponding to roleTypeId."
+        },
+        "contact": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/contact"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Individual contact details associated with the party."
+        },
+        "organisation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/organisation"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Organisation details associated with the party."
+        }
+      },
+      "required": ["roleTypeId", "roleType"]
+    },
+    "agentParty": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "roleTypeId": {
+          "type": "string",
+          "enum": ["agent"],
+          "description": "Source database value identifying the role of the party in relation to the application."
+        },
+        "roleType": {
+          "type": "string",
+          "enum": ["Agent"],
+          "description": "Display value corresponding to roleTypeId."
+        },
+        "contact": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/contact"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Individual contact details associated with the party."
+        },
+        "organisation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/organisation"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Organisation details associated with the party."
+        }
+      },
+      "required": ["roleTypeId", "roleType"]
+    },
+    "otherContactParty": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "roleTypeId": {
+          "type": "string",
+          "enum": ["interested-party", "statutory-consultee", "councillor", "other"],
+          "description": "Source database value identifying the role of the party in relation to the application."
+        },
+        "roleType": {
+          "type": "string",
+          "enum": ["Interested party", "Statutory consultee", "Councillor", "Other"],
+          "description": "Display value corresponding to roleTypeId."
+        },
+        "otherRoleType": {
+          "type": ["string", "null"],
+          "description": "Original contact role description where roleTypeId is other."
+        },
+        "contact": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/contact"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Individual contact details associated with the party."
+        },
+        "organisation": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/organisation"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "description": "Organisation details associated with the party."
+        }
+      },
+      "required": ["roleTypeId", "roleType"]
+    },
+    "s62aOrganisation": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "organisationId": {
+          "type": "string",
+          "description": "Source primary key for Organisation."
+        },
+        "organisationName": {
+          "type": "string",
+          "description": "Name of the organisation."
+        },
+        "contacts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/contact"
+          }
+        }
+      },
+      "required": ["organisationId", "organisationName"]
+    },
+    "s62aContact": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "contactId": {
+          "type": "string",
+          "description": "Source primary key for Contact."
+        },
+        "firstName": {
+          "type": ["string", "null"]
+        },
+        "lastName": {
+          "type": ["string", "null"]
+        },
+        "orgName": {
+          "type": ["string", "null"]
+        }
+      },
+      "required": ["contactId"]
+    },
+    "siteAddress": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["siteAddressId"],
+      "properties": {
+        "siteAddressId": {
+          "type": ["string"],
+          "description": "Identifier of the linked site Address record."
+        },
+        "line1": {
+          "type": ["string", "null"],
+          "description": "First line of the site address."
+        },
+        "line2": {
+          "type": ["string", "null"],
+          "description": "Second line of the site address."
+        },
+        "townCity": {
+          "type": ["string", "null"],
+          "description": "Town or city of the site address."
+        },
+        "county": {
+          "type": ["string", "null"],
+          "description": "County of the site address."
+        },
+        "postcode": {
+          "type": ["string", "null"],
+          "description": "Postcode of the site address."
+        }
+      }
+    },
+    "inspector": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "userId": {
+          "type": "string"
+        },
+        "assignedDate": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        },
+        "appointedDate": {
+          "type": ["string", "null"],
+          "format": "date-time"
+        }
+      },
+      "required": ["userId"]
+    },
+    "wasteType": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "wasteTypeId": {
+          "type": "string",
+          "enum": [
+            "inert-landfill",
+            "non-hazardous-landfill",
+            "hazardous-landfill",
+            "energy-from-waste-incineration",
+            "other-incineration",
+            "landfill-gas-generation-plant",
+            "pyrolysis-gasification",
+            "metal-recycling-site",
+            "transfer-stations",
+            "material-recovery-recycling-facilities",
+            "household-civic-amenity-sites",
+            "open-windrow-composting",
+            "in-vessel-composting",
+            "anaerobic-digestion",
+            "combined-mbt",
+            "sewage-treatment-works",
+            "other-treatment",
+            "recycling-facilities-cde",
+            "storage-of-waste",
+            "other-waste-management",
+            "other-developments",
+            "municipal",
+            "construction-demolition-excavation",
+            "commercial-and-industrial",
+            "hazardous"
+          ]
+        },
+        "wasteType": {
+          "type": ["string", "null"],
+          "enum": [
+            "Inert landfill",
+            "Non-hazardous landfill",
+            "Hazardous landfill",
+            "Energy from waste incineration",
+            "Other incineration",
+            "Landfill gas generation plant",
+            "Pyrolysis/gasification",
+            "Metal recycling site",
+            "Transfer stations",
+            "Material recovery/recycling facilities (MRFs)",
+            "Household civic amenity sites",
+            "Open windrow composting",
+            "In-vessel composting",
+            "Anaerobic digestion",
+            "Any combined mechanical, biological and/ or thermal treatment (MBT)",
+            "Sewage treatment works",
+            "Other treatment",
+            "Recycling facilities construction, demolition and excavation waste",
+            "Storage of waste",
+            "Other waste management",
+            "Other developments",
+            "Municipal",
+            "Construction, demolition and excavation",
+            "Commercial and industrial",
+            "Hazardous",
+            null
+          ]
+        },
+        "voidCapacity": {
+          "type": ["number", "null"]
+        },
+        "maxAnnualThroughput": {
+          "type": ["number", "null"]
+        },
+        "voidCapacityUnitId": {
+          "type": ["string", "null"],
+          "enum": ["cubic-metres", "tonnes", "litres", null]
+        },
+        "maxAnnualThroughputUnitId": {
+          "type": ["string", "null"],
+          "enum": ["cubic-metres", "tonnes", "litres", null]
+        }
+      },
+      "required": ["wasteTypeId"]
+    },
+    "housing": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "housingTypeId": {
+          "type": "string",
+          "enum": ["existing", "proposed"]
+        },
+        "housingType": {
+          "type": ["string", "null"],
+          "enum": ["Existing", "Proposed", null]
+        },
+        "occupancyTypeId": {
+          "type": "string",
+          "enum": [
+            "market-housing",
+            "social-affordable-intermediate-rent",
+            "affordable-home-ownership",
+            "starter-homes",
+            "self-build-and-custom-build"
+          ]
+        },
+        "occupancyType": {
+          "type": ["string", "null"],
+          "enum": [
+            "Market housing",
+            "Social, affordable or intermediate rent",
+            "Affordable home ownership",
+            "Starter homes",
+            "Self-build and custom build",
+            null
+          ]
+        },
+        "unitTypeId": {
+          "type": "string",
+          "enum": ["houses", "flats-maisonettes", "sheltered-housing", "bedsit-studio", "cluster-flats", "other"]
+        },
+        "unitType": {
+          "type": ["string", "null"],
+          "enum": ["Houses", "Flats/maisonettes", "Sheltered housing", "Bedsit/studio", "Cluster flats", "Other", null]
+        },
+        "bedroomsUnknown": {
+          "type": ["integer", "null"]
+        },
+        "bedroomsOne": {
+          "type": ["integer", "null"]
+        },
+        "bedroomsTwo": {
+          "type": ["integer", "null"]
+        },
+        "bedroomsThree": {
+          "type": ["integer", "null"]
+        },
+        "bedroomsFourPlus": {
+          "type": ["integer", "null"]
+        }
+      },
+      "required": ["housingTypeId", "occupancyTypeId", "unitTypeId"]
+    },
+    "floorspace": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "useClassTypeId": {
+          "type": "string",
+          "enum": [
+            "b2-general-industrial",
+            "b8-storage-and-distribution",
+            "c1-hotels",
+            "c2-residential-institutions",
+            "c2a-secure-residential-institutions",
+            "e-commercial-business-and-service",
+            "f1-learning-and-non-residential-institutions",
+            "f2-local-community",
+            "other"
+          ]
+        },
+        "useClassType": {
+          "type": ["string", "null"],
+          "enum": [
+            "B2 - General industrial",
+            "B8 - Storage and distribution",
+            "C1 - Hotels",
+            "C2 - Residential institutions",
+            "C2A - Secure residential institutions",
+            "E - Commercial, business and service",
+            "F1 - Learning and non-residential institutions",
+            "F2 - Local community",
+            "Other",
+            null
+          ]
+        },
+        "useClassSubtypeId": {
+          "type": ["string", "null"],
+          "enum": [
+            "e-retail",
+            "e-food-and-drink",
+            "e-financial-services",
+            "e-professional-services",
+            "e-other-service",
+            "e-indoor-sports",
+            "e-medical-or-health",
+            "e-creche",
+            "e-office",
+            "e-research-and-development",
+            "e-industrial-process",
+            "f1-education",
+            "f1-display-works-of-art",
+            "f1-museum",
+            "f1-public-library",
+            "f1-public-hall",
+            "f1-public-worship",
+            "f1-law-court",
+            "f2-essential-goods-shop",
+            "f2-community-hall",
+            "f2-outdoor-sport",
+            "f2-swimming-pool-or-rink",
+            null
+          ]
+        },
+        "useClassSubtype": {
+          "type": ["string", "null"],
+          "enum": [
+            "(a) Retail (other than hot food)",
+            "(b) Sale of food and drink",
+            "(c)(i) Financial services",
+            "(c)(ii) Professional services (other than health or medical)",
+            "(c)(iii) Any other service",
+            "(d) Indoor sports, recreation or fitness",
+            "(e) Medical or health services",
+            "(f) Creche, day nursery",
+            "(g)(i) Office",
+            "(g)(ii) Research and development of products or processes",
+            "(g)(iii) Any industrial process (that can be carried out within a residential area)",
+            "(a) Education",
+            "(b) Display works of art",
+            "(c) Museum",
+            "(d) Public library",
+            "(e) Public hall or exhibition hall",
+            "(f) Public worship or religious instruction",
+            "(g) Law court",
+            "(a) Shop selling essential goods (premises not over 280 m² and no other such facility within 1000m radius)",
+            "(b) Hall or meeting place for local community (principal use)",
+            "(c) Outdoor sport or recreation",
+            "(d) Indoor or outdoor swimming pool or skating rink",
+            null
+          ]
+        },
+        "otherTypeOfUse": {
+          "type": ["string", "null"]
+        },
+        "hasRoomsChange": {
+          "type": ["boolean", "null"]
+        },
+        "roomsLost": {
+          "type": ["integer", "null"]
+        },
+        "roomsProposed": {
+          "type": ["integer", "null"]
+        },
+        "netAdditionalRooms": {
+          "type": ["integer", "null"]
+        },
+        "areas": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/floorspaceArea"
+          }
+        }
+      },
+      "required": ["useClassTypeId"]
+    },
+    "floorspaceArea": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "floorspaceSetId": {
+          "type": "string",
+          "enum": ["standard", "shop", "net-tradeable"]
+        },
+        "floorspaceSet": {
+          "type": ["string", "null"],
+          "enum": ["Floorspace", "Shop floorspace", "Net tradeable area", null]
+        },
+        "existingGross": {
+          "type": ["number", "null"]
+        },
+        "grossLost": {
+          "type": ["number", "null"]
+        },
+        "grossProposed": {
+          "type": ["number", "null"]
+        },
+        "netAdditionalGross": {
+          "type": ["number", "null"]
+        }
+      },
+      "required": ["floorspaceSetId"]
+    },
+    "vehicleParking": {
+      "type": "object",
+      "additionalProperties": true,
+      "properties": {
+        "vehicleTypeId": {
+          "type": "string",
+          "enum": [
+            "cars",
+            "light_goods_vehicles_or_public_carrier_vehicles",
+            "motorcycles",
+            "disability_spaces",
+            "cycle_spaces",
+            "other"
+          ]
+        },
+        "vehicleType": {
+          "type": ["string", "null"],
+          "enum": [
+            "Cars",
+            "Light goods vehicles / public carrier vehicles",
+            "Motorcycles",
+            "Disability spaces",
+            "Cycle spaces",
+            "Other",
+            null
+          ]
+        },
+        "otherVehicleType": {
+          "type": ["string", "null"]
+        },
+        "existingSpaces": {
+          "type": ["integer", "null"]
+        },
+        "proposedSpaces": {
+          "type": ["integer", "null"]
+        }
+      },
+      "required": ["vehicleTypeId"]
+    }
+  }
+}
